@@ -4,16 +4,18 @@
 
 ## Para dar cuenta
 1. Publicación del manifiesto y de los Estatutos en el repositorio público `documentos` (P-004).
-2. Registro de decisiones de diseño de la plataforma de transparencia, D1–D24 (P-005).
+2. Registro de decisiones de diseño de la plataforma de transparencia, D1–D35 (P-005).
 3. Uso de asistentes de IA por cargo de la Junta Directiva y sus reglas de datos (P-010).
+4. Sistema contable elegido: Odoo Community con módulos OCA, autoalojado, para cuando haya cuenta bancaria (P-011).
 
 ## Para acuerdo
-4. Ratificación de la creación de la organización `asociacionmycelium` en GitHub y de la aceptación de sus condiciones en nombre de la Asociación, e informe de su configuración de seguridad (P-001).
-5. Designación de una segunda persona owner de la organización en GitHub (P-002).
-6. Ratificación de las licencias: CC BY-SA 4.0 para los textos institucionales y AGPL-3.0-or-later para el software (P-003).
-7. Ratificación, en su caso, de decisiones del punto 2 (P-005).
-8. Qué se publica de cada reunión de la Junta y en qué plazo (P-006).
-9. Consentimiento de las personas socias para publicar su condición de socio, y qué se publica (P-009).
+5. Ratificación de la creación de la organización `asociacionmycelium` en GitHub y de la aceptación de sus condiciones en nombre de la Asociación, e informe de su configuración de seguridad, que desde el 27/11/2026 admite paquetes públicos para la imagen de la página (P-001).
+6. Designación de una segunda persona owner de la organización en GitHub (P-002).
+7. Ratificación de las licencias: CC BY-SA 4.0 para los textos institucionales y AGPL-3.0-or-later para el software (P-003).
+8. Ratificación, en su caso, de decisiones del punto 2 (P-005).
+9. Qué se publica de cada reunión de la Junta y en qué plazo (P-006).
+10. Página de la asociación: contenido, publicación provisional en el dominio desde el 27/11/2026 y si se mantiene publicada (P-012).
+11. Consentimiento de las personas socias para publicar su condición de socio, y qué se publica (P-009).
 
 ## Varios
-10. Ruegos y preguntas.
+12. Ruegos y preguntas.

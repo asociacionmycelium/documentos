@@ -6,6 +6,7 @@ Textos públicos de la Asociación Mycelium. El historial de este repositorio mu
 |---|---|---|
 | [`manifiesto.md`](manifiesto.md) | Por qué existimos, para quién trabajamos y cómo | Vigente |
 | [`estatutos.md`](estatutos.md) | Estatutos aprobados en el acta fundacional del 9/11/2026 | Inscripción en el Registro Nacional de Asociaciones en trámite |
+| [`privacidad.md`](privacidad.md) | Qué datos trata la página de la asociación y qué derechos tienes. La página de privacidad sale de aquí | Borrador; lo conoce la Junta (P-012) |
 | [`junta/`](junta/) | Asuntos pendientes y órdenes del día de la Junta Directiva | En marcha |
 
 ## Cómo se mantienen

@@ -6,7 +6,7 @@
 1. Publicación del manifiesto y de los Estatutos en el repositorio público `documentos` (P-004).
 2. Registro de decisiones de diseño de la plataforma de transparencia, D1–D35 (P-005).
 3. Uso de asistentes de IA por cargo de la Junta Directiva y sus reglas de datos (P-010).
-4. Sistema contable elegido: Odoo Community con módulos OCA, autoalojado, para cuando haya cuenta bancaria (P-011).
+4. Odoo Community con módulos OCA, autoalojado: sistema contable para cuando haya cuenta bancaria y, desde el 30/11/2026, herramienta de gestión de la asociación, con acceso de IA de lectura y escritura (P-011).
 
 ## Para acuerdo
 5. Ratificación de la creación de la organización `asociacionmycelium` en GitHub y de la aceptación de sus condiciones en nombre de la Asociación, e informe de su configuración de seguridad, que desde el 27/11/2026 admite paquetes públicos para la imagen de la página (P-001).
@@ -16,6 +16,7 @@
 9. Qué se publica de cada reunión de la Junta y en qué plazo (P-006).
 10. Página de la asociación: contenido, publicación provisional en el dominio desde el 27/11/2026 y si se mantiene publicada (P-012).
 11. Consentimiento de las personas socias para publicar su condición de socio, y qué se publica (P-009).
+12. Datos básicos de las personas de la Junta en los asistentes de IA, con el consentimiento de cada una, y acceso de IA a Odoo sin campos personales denegados (P-010).
 
 ## Varios
-12. Ruegos y preguntas.
+13. Ruegos y preguntas.

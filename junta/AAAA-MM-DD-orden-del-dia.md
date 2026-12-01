@@ -14,7 +14,7 @@
 7. Ratificación de las licencias: CC BY-SA 4.0 para los textos institucionales y AGPL-3.0-or-later para el software (P-003).
 8. Ratificación, en su caso, de decisiones del punto 2 (P-005).
 9. Qué se publica de cada reunión de la Junta y en qué plazo (P-006).
-10. Página de la asociación: contenido, publicación provisional en el dominio desde el 27/11/2026 y si se mantiene publicada (P-012).
+10. Página de la asociación: contenido, publicación provisional en el dominio desde el 01/12/2026 y si se mantiene publicada (P-012).
 11. Consentimiento de las personas socias para publicar su condición de socio, y qué se publica (P-009).
 12. Datos básicos de las personas de la Junta en los asistentes de IA, con el consentimiento de cada una, y acceso de IA a Odoo sin campos personales denegados (P-010).
 

@@ -1,0 +1,111 @@
+# Reglas de la Asamblea General para la plataforma de votaciones
+# (https://github.com/asociacionmycelium/votaciones, modelo de reglas,
+# versión 1 del esquema). Salen de los Estatutos. Si cambian los Estatutos,
+# cambian estas reglas. Las interpretaciones están en README.md.
+version: 1
+
+organo:
+  id: asamblea_general
+  nombre: Asamblea General
+  # Sin órgano superior.
+
+cargos: [presidencia, secretaria_tesoreria]   # art. 13.3
+
+tipos_de_asunto:
+  dar_cuenta: { se_vota: false }
+  acuerdo: { se_vota: true }
+  # Art. 14.2: dos tercios de las personas presentes o representadas, en
+  # Asamblea convocada específicamente con tal objeto (modificación de los
+  # Estatutos, disolución, fusión o transformación, inmovilizado, sociedades
+  # mercantiles y retribución de miembros de la Junta).
+  acuerdo_cualificado:
+    se_vota: true
+    requiere_convocatoria_especifica: true
+    mayoria:
+      minimo: { al_menos: "2/3" }
+      base: asistentes
+    empate: [rechazar]
+
+# R1. Art. 27.1. El acuerdo por escrito y sin sesión (art. 27.3) es solo de la
+# Junta.
+modalidades:
+  sesion: [presencial, telematica, mixta]
+  procedimiento_escrito:
+    permitido: false
+
+# R2. Arts. 11.2 y 12.
+convocatoria:
+  quien_convoca:
+    - cargo: presidencia
+    - organo: junta_directiva
+    - peticion_de_miembros: { al_menos: "1/10" }
+  antelacion_minima: P15D                     # quince días naturales
+  canales: [plataforma, correo_electronico]
+  sin_convocatoria_si_todos_presentes_y_aceptan: false   # los Estatutos no lo prevén
+  segunda_convocatoria:
+    separacion_minima: PT30M
+  peticion_de_puntos:
+    quien: { al_menos: "1/10" }
+    hasta: P5D
+
+# R3. Art. 13.1: un tercio de los socios con voto, presentes o representados;
+# en segunda convocatoria, cualquiera que sea su número.
+quorum:
+  base: miembros_con_voto
+  minimo: { al_menos: "1/3" }
+  en_segunda_convocatoria: sin_minimo
+
+# R4. Art. 14.1: mayoría simple, más votos a favor que en contra.
+mayoria:
+  minimo: { mas_de: "1/2" }
+  base: votos_a_favor_y_en_contra
+
+# R5. Art. 28.1 y 28.3. Si todos están afectados: los Estatutos solo lo dicen
+# de la Junta. Interpretación.
+conflicto_de_intereses:
+  excluye_de: [deliberacion, votacion]
+  cuenta_para_quorum: false
+  cuenta_para_mayoria: false
+  si_todos_afectados: rechazar
+
+# R6. Los Estatutos no regulan el empate de la Asamblea. Con «más votos a favor
+# que en contra», un empate no llega a la mayoría. Interpretación.
+empate:
+  - rechazar
+
+# R7. Art. 10.2: cada socio tiene un voto. Nominal: interpretación.
+voto:
+  tipo: nominal
+  el_asunto_puede_cambiarlo: false
+  opciones: [a_favor, en_contra, abstencion]
+  se_puede_cambiar_hasta_el_cierre: false
+
+# R8. Art. 13.2: por escrito, también en formato electrónico, en otro socio,
+# para una reunión concreta; como mucho dos delegaciones por socio.
+delegacion:
+  permitida: true
+  en: miembros_con_voto
+  maximo_por_persona: 2
+  constancia: por_escrito
+  alcance: por_reunion
+
+# R9. Art. 13.3: actúan como presidente y secretario la Presidencia y la
+# Secretaría-Tesorería. Art. 27.4: firma electrónica.
+acta:
+  levanta: { cargo: secretaria_tesoreria }
+  visa: { cargo: presidencia }
+  firma: electronica
+  contenido_minimo:
+    - sistema_seguido
+    - orden_del_dia
+    - asistentes
+    - propuesta_votada
+    - recuento
+    - exclusiones_por_conflicto
+    - quorum
+    - resultado
+    - referencia_de_integridad
+
+# R10. Art. 25. Interpretación.
+credenciales:
+  da_fe: { cargo: secretaria_tesoreria }

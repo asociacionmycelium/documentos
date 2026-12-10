@@ -45,7 +45,7 @@ La Presidencia da cuenta de que el manifiesto y los Estatutos están publicados 
 Tipo: `dar_cuenta`
 
 ```text
-La Presidencia da cuenta del registro de decisiones de diseño de la plataforma de transparencia, de D1 a D41, en el fichero docs/01-vision-y-decisiones.md del repositorio transparencia, en el commit <commit al abrir>, y de las notas "Para conocer" del asunto P-005 de junta/pendientes.md del repositorio documentos.
+La Presidencia da cuenta del registro de decisiones de diseño de la plataforma de transparencia, de D1 a D46, en el fichero docs/01-vision-y-decisiones.md del repositorio transparencia, en el commit <commit al abrir>, y de las notas "Para conocer" del asunto P-005 de junta/pendientes.md del repositorio documentos.
 ```
 
 #### 4. Asistentes de IA por cargo y acceso de IA a Odoo (P-010)
@@ -87,7 +87,7 @@ La Junta Directiva ratifica la creación de la organización asociacionmycelium 
 Tipo: `acuerdo` (art. 22.1)
 
 ```text
-La Junta Directiva designa a la persona que ocupa la <cargo por confirmar> como segunda owner de la organización asociacionmycelium en GitHub, con membresía privada, para que la organización no dependa de una sola cuenta.
+La Junta Directiva designa a la persona que ocupa la Secretaría-Tesorería como segunda owner de la organización asociacionmycelium en GitHub, con membresía privada, para que la organización no dependa de una sola cuenta.
 ```
 
 #### 9. Licencias de los textos y del software (P-003)
@@ -98,12 +98,12 @@ Tipo: `acuerdo` (art. 6.1)
 La Junta Directiva ratifica las licencias de la Asociación: CC BY-SA 4.0 para los textos institucionales y AGPL-3.0-or-later para el software.
 ```
 
-#### 10. Ratificación de las decisiones D1 a D41 (P-005)
+#### 10. Ratificación de las decisiones D1 a D46 (P-005)
 
 Tipo: `acuerdo`
 
 ```text
-La Junta Directiva ratifica las decisiones D1 a D41 del registro de decisiones de diseño de la plataforma de transparencia, tal como están en el fichero docs/01-vision-y-decisiones.md del repositorio transparencia, en el commit <commit al abrir>.
+La Junta Directiva ratifica las decisiones D1 a D46 del registro de decisiones de diseño de la plataforma de transparencia, tal como están en el fichero docs/01-vision-y-decisiones.md del repositorio transparencia, en el commit <commit al abrir>.
 ```
 
 Si en la deliberación algún miembro quiere dejar fuera alguna decisión, la propuesta se corrige antes de votar, y esa decisión va en un asunto aparte.
@@ -113,10 +113,10 @@ Si en la deliberación algún miembro quiere dejar fuera alguna decisión, la pr
 Tipo: `acuerdo`
 
 ```text
-La Junta Directiva acuerda publicar, en el repositorio documentos y en la página de la Asociación, de cada asunto que trate: su título, su tipo, la propuesta votada, el resultado (adoptado o no adoptado) y la fecha, en los siete días naturales siguientes al cierre. No se publica el voto de cada cargo, ni quién se apartó por conflicto de intereses, ni un recuento que deje deducir el voto, mientras no haya un análisis propio de su base jurídica. Hasta la inscripción en el Registro Nacional de Asociaciones solo aparecen cargos, nunca nombres.
+La Junta Directiva acuerda publicar, en el repositorio documentos y en la página de la Asociación, de cada asunto que trate: su título, su tipo, la propuesta votada, el resultado (adoptado o no adoptado) y la fecha, en los siete días naturales siguientes al cierre. Cualquier miembro de la Junta puede pedir, antes de que venza ese plazo, que se amplíe hasta treinta días naturales. No se publica el voto de cada cargo, ni quién se apartó por conflicto de intereses, ni un recuento que deje deducir el voto, mientras no haya un análisis propio de su base jurídica. Hasta la inscripción en el Registro Nacional de Asociaciones solo aparecen cargos, nunca nombres.
 ```
 
-El plazo de siete días es una propuesta: se puede cambiar en la deliberación.
+Los plazos de siete y treinta días son una propuesta: se pueden cambiar en la deliberación.
 
 #### 12. Datos básicos de la Junta en los asistentes de IA (P-010)
 
@@ -133,10 +133,10 @@ El consentimiento de cada persona no se vota: se pide después, a cada una por s
 Tipo: `acuerdo` (arts. 22.1, 25 y 44.1)
 
 ```text
-La Junta Directiva acuerda mantener el acceso de IA a Odoo como administrador de las aplicaciones (Proyecto, Eventos, Encuestas, Empleados, Partes de horas y Contabilidad), sin acceso a los ajustes generales, con cada escritura confirmada tras una vista previa por la persona que usa el asistente. La contabilidad la lleva la Secretaría-Tesorería (art. 25).
+La Junta Directiva acuerda mantener el acceso de IA a Odoo como administrador de las aplicaciones (Proyecto, Eventos, Encuestas, Empleados, Partes de horas y Contabilidad), sin acceso a los ajustes generales, con cada escritura confirmada tras una vista previa por la persona que usa el asistente. En Contabilidad, la IA hace el trabajo (registrar facturas y pagos, conciliar los extractos bancarios, validar las cuentas bancarias de pago, preparar las cuentas) y la Secretaría-Tesorería, que lleva la contabilidad (art. 25), lo revisa y da su conformidad antes de que quede firme o de que se use para pagar. La Secretaría-Tesorería puede encargar esa revisión a la Presidencia, que le da cuenta del resultado, siempre que no la haga quien confirmó esa escritura en Odoo. La Junta revisa esta regla cuando la contabilidad esté en marcha.
 ```
 
-Si no se adopta, se abre otro asunto con la regla anterior: la IA solo deja borradores que contabiliza una persona.
+La idea: la IA quita el trabajo mecánico, con menos margen de error que a mano, y una persona certifica que está bien. Cómo se hace en Odoo esa conformidad (borradores que valida la Secretaría-Tesorería, una revisión de lo conciliado, o las dos) se concreta al instalar la contabilidad, que aún no está instalada. Si no se adopta, se abre otro asunto con la regla anterior: la IA solo deja borradores que contabiliza una persona.
 
 #### 14. Contenido de la página y su publicación (P-012)
 
@@ -172,15 +172,17 @@ Tipo: `acuerdo`
 La Junta Directiva acuerda que en el alta se pida a cada persona socia, de forma expresa y separada de lo demás, su consentimiento para publicar su condición de socia, y que pueda retirarlo en cualquier momento. Solo se publica de quien lo haya dado, y solo el nombre con el que quiera aparecer. No se publica nada hasta la inscripción en el Registro Nacional de Asociaciones. Los datos de socios nunca se guardan en git.
 ```
 
-Qué se publica («el nombre con el que quiera aparecer») es una propuesta: se puede cambiar en la deliberación.
+Qué se publica («el nombre con el que quiera aparecer»: un alias, el nombre de pila o el nombre completo) lo decide cada persona, para exponer solo lo que quiera. Se puede cambiar en la deliberación.
 
 #### 18. Registro de actividades de tratamiento (P-013)
 
 Tipo: `acuerdo` (art. 22.1)
 
 ```text
-La Junta Directiva acuerda llevar un registro de actividades de tratamiento de datos personales: una tabla con cada tratamiento (los datos técnicos de las visitas a la página, la relación de socios, el voto de cada cargo en la plataforma de votaciones y los demás que haya). El asistente de IA puede prepararlo, y lo mantiene al día la Secretaría-Tesorería. Cuando esté hecho, la Junta fija en un asunto aparte el plazo de conservación del acta y del voto firmado en la plataforma de votaciones (P-014).
+La Junta Directiva acuerda llevar un registro de actividades de tratamiento de datos personales: una tabla con cada tratamiento (los datos técnicos de las visitas a la página, la relación de socios, el voto de cada cargo en la plataforma de votaciones y los demás que haya). El asistente de IA puede prepararlo, y lo mantiene al día la Presidencia. Cuando esté hecho, la Junta fija en un asunto aparte el plazo de conservación del acta y del voto firmado en la plataforma de votaciones (P-014).
 ```
+
+La Presidencia lo propone porque hoy lleva la parte técnica: la página, Odoo y la plataforma de votaciones. Para conocer: la UE tramita una reforma del apartado del RGPD que exime del registro a las organizaciones pequeñas (procedimiento 2025/0130(COD), aprobado en primera lectura por el Parlamento Europeo el 24/11/2026, pendiente del Consejo, cotejado el 10/12/2026). Hasta que se publique, rige el texto actual. Si la reforma quita la obligación a la Asociación, el registro sigue sirviendo para fijar los plazos de conservación.
 
 #### 19. Proyecto de software de votaciones (P-015)
 

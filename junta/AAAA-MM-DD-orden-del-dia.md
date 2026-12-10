@@ -1,22 +1,197 @@
-# Orden del día — Junta Directiva, AAAA-MM-DD
+# Orden del día — Junta Directiva, primer procedimiento escrito (AAAA-MM-DD)
 
-> Borrador. Fecha, hora y modalidad (presencial, telemática o mixta, art. 27.1) por fijar. La convocatoria se envía a cada miembro por medios electrónicos con al menos 48 horas de antelación (art. 21.1).
+> Borrador. La Junta trata estos asuntos por escrito y sin sesión (art. 27.3), en la plataforma de [votaciones](https://github.com/asociacionmycelium/votaciones) de la Asociación, cuando esté lista. Las reglas están en [`votaciones/junta-directiva.yaml`](../votaciones/junta-directiva.yaml). La fecha del nombre es la de apertura del primer asunto.
 
-## Para dar cuenta
-1. Publicación del manifiesto y de los Estatutos en el repositorio público `documentos` (P-004).
-2. Registro de decisiones de diseño de la plataforma de transparencia, D1–D37 (P-005).
-3. Uso de asistentes de IA por cargo de la Junta Directiva y sus reglas de datos (P-010).
-4. Odoo Community con módulos OCA, autoalojado: sistema contable para cuando haya cuenta bancaria y, desde el 30/11/2026, herramienta de gestión de la asociación, con acceso de IA de lectura y escritura y, desde la misma fecha, de administración de las aplicaciones, contabilidad incluida (P-011).
+## Cómo va
 
-## Para acuerdo
-5. Ratificación de la creación de la organización `asociacionmycelium` en GitHub y de la aceptación de sus condiciones en nombre de la Asociación, e informe de su configuración de seguridad, que desde el 27/11/2026 admite paquetes públicos para la imagen de la página (P-001).
-6. Designación de una segunda persona owner de la organización en GitHub (P-002).
-7. Ratificación de las licencias: CC BY-SA 4.0 para los textos institucionales y AGPL-3.0-or-later para el software (P-003).
-8. Ratificación, en su caso, de decisiones del punto 2 (P-005).
-9. Qué se publica de cada reunión de la Junta y en qué plazo (P-006).
-10. Página de la asociación: contenido, publicación provisional en el dominio desde el 01/12/2026 y si se mantiene publicada (P-012).
-11. Consentimiento de las personas socias para publicar su condición de socio, y qué se publica (P-009).
-12. Datos básicos de las personas de la Junta en los asistentes de IA, con el consentimiento de cada una, y acceso de IA a Odoo sin campos personales denegados (P-010).
+- **Un asunto, un registro.** Cada asunto se abre en la plataforma por separado. Tiene al menos 48 horas de deliberación y 48 de votación, su propia oposición y su propia acta. Los asuntos de la segunda parte se pueden abrir a la vez.
+- **Tipo.** Un asunto `dar_cuenta` informa a la Junta y no se vota. Un asunto `acuerdo` se vota: a favor, en contra o abstención (art. 21.2). Si un P-NNN pide las dos cosas, sale en dos asuntos.
+- **Oposición.** Cualquier miembro puede oponerse al procedimiento escrito hasta que se cierra la votación. Con una sola oposición, ese asunto pasa a sesión (art. 27.1). Los demás asuntos siguen.
+- **Propuesta.** El texto de cada bloque de código es la propuesta literal, en texto plano, tal como se pega en la plataforma. Se puede corregir durante la deliberación, y se vota la última versión. La explicación completa está en su asunto de [`pendientes.md`](pendientes.md).
+- **Lo que se publica** de cada asunto lo decide P-006. Hasta la inscripción, solo cargos, nunca nombres.
 
-## Varios
-13. Ruegos y preguntas.
+## Antes de abrir el primer asunto (fuera de la plataforma)
+
+1. Cada cargo recibe y conoce las notas «Para conocer» de P-014: quién ve el tráfico y la base de datos de la instancia, las reglas de la Junta en la plataforma y la conservación provisional.
+2. La prueba de uso de la plataforma y el acuerdo ficticio con los tres cargos (votaciones #20 y #1). Si se ve algo que cambie las reglas, se corrigen antes de seguir.
+3. La constitución de la Junta en la plataforma, firmada por todos sus miembros, y las passkeys de cada uno, con la fe de la Secretaría-Tesorería (art. 25).
+
+## Primera parte: la herramienta
+
+### 1. Herramienta de votación y libro de actas electrónicos (P-014)
+
+Tipo: `acuerdo` (arts. 22.1 y 27)
+
+```text
+La Junta Directiva acuerda deliberar y votar sus asuntos en la plataforma de votaciones de la Asociación, con las reglas del fichero votaciones/junta-directiva.yaml del repositorio documentos vigentes al abrir cada asunto, y llevar el libro de actas (art. 44.1) en soporte electrónico, con firma electrónica (art. 27.4) y una prueba de integridad sellada en el tiempo, sin datos personales en ninguna cadena pública. El acta y el voto firmado de cada cargo se conservan sin límite hasta que la Junta fije un plazo junto con el registro de actividades de tratamiento (P-013). Cualquier miembro puede pedir que un asunto se trate en sesión oponiéndose al procedimiento escrito.
+```
+
+Es el primer asunto real de la plataforma. Los Estatutos ya permiten el voto electrónico y el acuerdo sin sesión (arts. 27.2 y 27.3): lo que se acuerda aquí es la herramienta concreta y el libro de actas. Si alguien se opone, el asunto pasa a sesión, y los de la segunda parte esperan a que se resuelva.
+
+## Segunda parte: los demás asuntos
+
+### Para dar cuenta
+
+#### 2. Publicación del manifiesto y de los Estatutos (P-004)
+
+Tipo: `dar_cuenta`
+
+```text
+La Presidencia da cuenta de que el manifiesto y los Estatutos están publicados desde el 24/11/2026 en el repositorio público documentos de la Asociación, con licencia CC BY-SA 4.0. Del manifiesto se quitó la frase "Borrador para compartir entre las personas fundadoras". De los Estatutos se publica el texto íntegro aprobado en el acta fundacional, sin el cuadro de firmas, porque tiene datos personales de las personas promotoras.
+```
+
+#### 3. Registro de decisiones de la plataforma de transparencia (P-005)
+
+Tipo: `dar_cuenta`
+
+```text
+La Presidencia da cuenta del registro de decisiones de diseño de la plataforma de transparencia, de D1 a D41, en el fichero docs/01-vision-y-decisiones.md del repositorio transparencia, en el commit <commit al abrir>, y de las notas "Para conocer" del asunto P-005 de junta/pendientes.md del repositorio documentos.
+```
+
+#### 4. Asistentes de IA por cargo y acceso de IA a Odoo (P-010)
+
+Tipo: `dar_cuenta`
+
+```text
+La Presidencia da cuenta del uso de asistentes de IA por cargo de la Junta Directiva: un repositorio privado por cargo, el primero el de la Presidencia, con sus procedimientos, su calendario y su registro, para que el cargo no dependa de la memoria de una persona. Sus reglas: ningún dato personal en los repositorios ni en los asistentes hasta revisar el proveedor de IA; cada persona usa su propia cuenta; el asistente prepara y la persona del cargo decide y firma. Da cuenta también de que desde el 30/11/2026, por decisión de la Presidencia, el acceso de IA a Odoo no deniega los campos personales, y de que en Odoo solo hay datos de prueba y, en su caso, de la Presidencia.
+```
+
+#### 5. Odoo como sistema contable y de gestión (P-011)
+
+Tipo: `dar_cuenta`
+
+```text
+La Presidencia da cuenta de que la Asociación usará Odoo Community 19.0 con módulos OCA, autoalojado, como sistema contable cuando haya cuenta bancaria y, desde el 30/11/2026, como herramienta de gestión: tareas, proyectos, contactos, encuestas y eventos. El acceso de IA se hace por un servidor MCP autoalojado, con un usuario propio. Desde el 30/11/2026, por decisión de la Presidencia, ese usuario administra las aplicaciones (Proyecto, Eventos, Encuestas, Empleados, Partes de horas y Contabilidad) y puede validar cuentas bancarias, sin acceso a los ajustes generales. Cada escritura pasa por una vista previa y la confirma la persona que usa el asistente. La contabilidad aún no está instalada. El detalle está en el doc 02 del repositorio transparencia.
+```
+
+#### 6. Página de la Asociación y su publicación provisional (P-012)
+
+Tipo: `dar_cuenta`
+
+```text
+La Presidencia da cuenta de la página de la Asociación, que es también la plataforma de transparencia, publicada de forma provisional en asociacionmycelium.org desde el 01/12/2026 para que la Junta la vea: el manifiesto, el estado de la Asociación, los asuntos de la Junta agrupados por estado, las secciones que aún no tienen datos y qué les falta, y el correo de contacto administracion@asociacionmycelium.org. Hoy no aparece en los buscadores. Da cuenta también de su texto de privacidad (privacidad.md del repositorio documentos), de las dos cookies de seguridad que pone Cloudflare por la protección contra bots, que desde el 10/12/2026 salen sobre todo cuando Cloudflare enseña una comprobación, y de que un cambio firmado en el repositorio documentos llega a la página sin sacar una versión nueva.
+```
+
+### Para acuerdo
+
+#### 7. Organización de la Asociación en GitHub (P-001)
+
+Tipo: `acuerdo` (art. 22.7)
+
+```text
+La Junta Directiva ratifica la creación de la organización asociacionmycelium en GitHub y la aceptación de sus condiciones de servicio en nombre de la Asociación, con la configuración de seguridad descrita en el asunto P-001: autenticación en dos pasos obligatoria, commits firmados, ramas protegidas, revisión automática antes de publicar, paquetes públicos solo para la imagen de la página de transparencia y solo acciones de GitHub.
+```
+
+#### 8. Segunda persona owner de la organización en GitHub (P-002)
+
+Tipo: `acuerdo` (art. 22.1)
+
+```text
+La Junta Directiva designa a la persona que ocupa la <cargo por confirmar> como segunda owner de la organización asociacionmycelium en GitHub, con membresía privada, para que la organización no dependa de una sola cuenta.
+```
+
+#### 9. Licencias de los textos y del software (P-003)
+
+Tipo: `acuerdo` (art. 6.1)
+
+```text
+La Junta Directiva ratifica las licencias de la Asociación: CC BY-SA 4.0 para los textos institucionales y AGPL-3.0-or-later para el software.
+```
+
+#### 10. Ratificación de las decisiones D1 a D41 (P-005)
+
+Tipo: `acuerdo`
+
+```text
+La Junta Directiva ratifica las decisiones D1 a D41 del registro de decisiones de diseño de la plataforma de transparencia, tal como están en el fichero docs/01-vision-y-decisiones.md del repositorio transparencia, en el commit <commit al abrir>.
+```
+
+Si en la deliberación algún miembro quiere dejar fuera alguna decisión, la propuesta se corrige antes de votar, y esa decisión va en un asunto aparte.
+
+#### 11. Qué se publica de cada asunto de la Junta (P-006)
+
+Tipo: `acuerdo`
+
+```text
+La Junta Directiva acuerda publicar, en el repositorio documentos y en la página de la Asociación, de cada asunto que trate: su título, su tipo, la propuesta votada, el resultado (adoptado o no adoptado) y la fecha, en los siete días naturales siguientes al cierre. No se publica el voto de cada cargo, ni quién se apartó por conflicto de intereses, ni un recuento que deje deducir el voto, mientras no haya un análisis propio de su base jurídica. Hasta la inscripción en el Registro Nacional de Asociaciones solo aparecen cargos, nunca nombres.
+```
+
+El plazo de siete días es una propuesta: se puede cambiar en la deliberación.
+
+#### 12. Datos básicos de la Junta en los asistentes de IA (P-010)
+
+Tipo: `acuerdo` (art. 22.1)
+
+```text
+La Junta Directiva acuerda que los asistentes de IA de la Junta puedan leer en Odoo el nombre, el domicilio, el correo y, como mucho, el DNI de cada persona de la Junta que lo consienta, solo para preparar las convocatorias, las comunicaciones y los trámites de la Junta. Cada persona da o niega su consentimiento por separado, fuera de este acuerdo, con una declaración expresa, después de saber que puede retirarlo en cualquier momento tan fácilmente como lo dio. El consentimiento se guarda fuera de git, en un sistema con control de acceso.
+```
+
+El consentimiento de cada persona no se vota: se pide después, a cada una por separado.
+
+#### 13. Acceso de IA a Odoo: administración de las aplicaciones (P-011)
+
+Tipo: `acuerdo` (arts. 22.1, 25 y 44.1)
+
+```text
+La Junta Directiva acuerda mantener el acceso de IA a Odoo como administrador de las aplicaciones (Proyecto, Eventos, Encuestas, Empleados, Partes de horas y Contabilidad), sin acceso a los ajustes generales, con cada escritura confirmada tras una vista previa por la persona que usa el asistente. La contabilidad la lleva la Secretaría-Tesorería (art. 25).
+```
+
+Si no se adopta, se abre otro asunto con la regla anterior: la IA solo deja borradores que contabiliza una persona.
+
+#### 14. Contenido de la página y su publicación (P-012)
+
+Tipo: `acuerdo` (art. 22.1)
+
+```text
+La Junta Directiva aprueba el contenido actual de la página de la Asociación en asociacionmycelium.org, acuerda que se mantenga publicada y que pueda aparecer en los buscadores.
+```
+
+#### 15. Privacidad de la página y cookies de seguridad (P-012)
+
+Tipo: `acuerdo` (art. 22.1)
+
+```text
+La Junta Directiva aprueba el texto de privacidad de la página (privacidad.md del repositorio documentos, en el commit <commit al abrir>) y acuerda mantener la protección contra bots de Cloudflare con sus dos cookies de seguridad, sin banner de cookies, tal como explica ese texto.
+```
+
+En P-012 consta lo que no está verificado: si esas cookies quedan exentas del consentimiento y si la norma de cookies alcanza a una web sin actividad económica.
+
+#### 16. Información general en el pie de la página (P-012)
+
+Tipo: `acuerdo` (art. 22.1)
+
+```text
+La Junta Directiva acuerda que el pie de la página de la Asociación lleve una información general voluntaria con la denominación, el NIF y el correo administracion@asociacionmycelium.org, sin domicilio.
+```
+
+#### 17. Consentimiento de las personas socias para publicar su condición (P-009)
+
+Tipo: `acuerdo`
+
+```text
+La Junta Directiva acuerda que en el alta se pida a cada persona socia, de forma expresa y separada de lo demás, su consentimiento para publicar su condición de socia, y que pueda retirarlo en cualquier momento. Solo se publica de quien lo haya dado, y solo el nombre con el que quiera aparecer. No se publica nada hasta la inscripción en el Registro Nacional de Asociaciones. Los datos de socios nunca se guardan en git.
+```
+
+Qué se publica («el nombre con el que quiera aparecer») es una propuesta: se puede cambiar en la deliberación.
+
+#### 18. Registro de actividades de tratamiento (P-013)
+
+Tipo: `acuerdo` (art. 22.1)
+
+```text
+La Junta Directiva acuerda llevar un registro de actividades de tratamiento de datos personales: una tabla con cada tratamiento (los datos técnicos de las visitas a la página, la relación de socios, el voto de cada cargo en la plataforma de votaciones y los demás que haya). El asistente de IA puede prepararlo, y lo mantiene al día la Secretaría-Tesorería. Cuando esté hecho, la Junta fija en un asunto aparte el plazo de conservación del acta y del voto firmado en la plataforma de votaciones (P-014).
+```
+
+#### 19. Proyecto de software de votaciones (P-015)
+
+Tipo: `acuerdo` (art. 22.1)
+
+```text
+La Junta Directiva acuerda que la plataforma de votaciones sea un proyecto de software de la Asociación, con licencia AGPL-3.0-or-later y la Asociación como titular de los derechos, y proponer a la Asamblea General un reglamento de régimen interno que permita licencias duales (arts. 6.4 y 15.7). Hasta que la Asamblea lo apruebe y haya una política de contribuciones (P-007), solo rige la AGPL y no se aceptan contribuciones externas.
+```
+
+## Fuera de este procedimiento
+
+- **P-007**, la política de contribuciones: hasta la primera contribución externa.
+- **P-008**, la composición de la Junta en la página: después de la inscripción.
+- **Los consentimientos del asunto 12:** cada persona por separado, después del acuerdo.

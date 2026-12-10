@@ -32,7 +32,7 @@ Cloudflare guarda los datos de las peticiones mientras los necesita para prestar
 
 ## Cookies
 
-La asociación no pone ninguna. Como la página está protegida contra bots, Cloudflare puede poner dos cookies de seguridad y un pequeño script suyo que comprueba si quien visita es una persona:
+La asociación no pone ninguna. Como la página está protegida contra bots, Cloudflare puede poner dos cookies de seguridad, sobre todo si tu visita le parece de un bot y te enseña una comprobación antes de la página:
 
 - `__cf_bm`: sirve para calcular si la visita es de un bot. Va cifrada, es distinta en cada sitio web y caduca tras 30 minutos sin actividad.
 - `cf_clearance`: guarda que tu navegador ya pasó la comprobación, para no repetírtela. Dura 30 minutos.

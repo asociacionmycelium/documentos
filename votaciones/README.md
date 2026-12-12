@@ -11,6 +11,8 @@ La prueba de P-014 es con la Junta. La Asamblea está porque la Junta le eleva u
 
 Si cambian los Estatutos, se cambian estas reglas en el mismo commit o en el siguiente. Un asunto se rige por las reglas vigentes cuando se abre, y su apertura cita el SHA-256 del fichero.
 
+**Mientras no se arregle [votaciones#38](https://github.com/asociacionmycelium/votaciones/issues/38), estas reglas solo se cambian cuando el órgano no tiene asuntos abiertos.** Hoy la instancia calcula el cierre y el acta de un asunto abierto con las reglas que tiene en ese momento, no con las que citó el asunto al abrirse. Si son distintas, el asunto se puede quedar sin cerrar. Vale también para un cambio pequeño, como añadir `acta.lectores`.
+
 ## Interpretaciones
 
 Los Estatutos no lo dicen todo, y el modelo de reglas no admite valores por defecto. Lo que sigue es interpretación. La Junta lo conoce en P-014 y puede cambiarlo.

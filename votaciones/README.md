@@ -11,7 +11,7 @@ La prueba de P-014 es con la Junta. La Asamblea está porque la Junta le eleva u
 
 Si cambian los Estatutos, se cambian estas reglas en el mismo commit o en el siguiente. Un asunto se rige por las reglas vigentes cuando se abre, y su apertura cita el SHA-256 del fichero.
 
-**Mientras no se arregle [votaciones#38](https://github.com/asociacionmycelium/votaciones/issues/38), estas reglas solo se cambian cuando el órgano no tiene asuntos abiertos.** Hoy la instancia calcula el cierre y el acta de un asunto abierto con las reglas que tiene en ese momento, no con las que citó el asunto al abrirse. Si son distintas, el asunto se puede quedar sin cerrar. Vale también para un cambio pequeño, como añadir `acta.lectores`.
+**Desde la versión 0.7.0 de la plataforma ([D48](https://github.com/asociacionmycelium/votaciones/blob/main/docs/decisiones.md), [votaciones#38](https://github.com/asociacionmycelium/votaciones/issues/38)), estas reglas se pueden cambiar aunque el órgano tenga asuntos abiertos.** Cada asunto abierto sigue hasta el acta con las reglas que citó al abrirse, y las nuevas valen para los asuntos que se abran después. Al arrancar, la instancia avisa en su registro de cada asunto que sigue con otras reglas. **Una excepción:** el cargo que da fe de las passkeys (`credenciales.da_fe`) se cambia solo cuando el órgano no tiene asuntos abiertos, mientras no se arregle [votaciones#42](https://github.com/asociacionmycelium/votaciones/issues/42). Mientras tanto, dentro de un asunto abierto la página que firma enseña lo de las reglas nuevas, y la instancia rechaza lo que las del asunto no admiten ([votaciones#41](https://github.com/asociacionmycelium/votaciones/issues/41)).
 
 ## Interpretaciones
 

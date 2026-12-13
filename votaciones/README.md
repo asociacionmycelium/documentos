@@ -11,7 +11,7 @@ La prueba de P-014 es con la Junta. La Asamblea está porque la Junta le eleva u
 
 Si cambian los Estatutos, se cambian estas reglas en el mismo commit o en el siguiente. Un asunto se rige por las reglas vigentes cuando se abre, y su apertura cita el SHA-256 del fichero.
 
-**Desde la versión 0.7.0 de la plataforma ([D48](https://github.com/asociacionmycelium/votaciones/blob/main/docs/decisiones.md), [votaciones#38](https://github.com/asociacionmycelium/votaciones/issues/38)), estas reglas se pueden cambiar aunque el órgano tenga asuntos abiertos.** Cada asunto abierto sigue hasta el acta con las reglas que citó al abrirse, y las nuevas valen para los asuntos que se abran después. Al arrancar, la instancia avisa en su registro de cada asunto que sigue con otras reglas. **Una excepción:** el cargo que da fe de las passkeys (`credenciales.da_fe`) se cambia solo cuando el órgano no tiene asuntos abiertos, mientras no se arregle [votaciones#42](https://github.com/asociacionmycelium/votaciones/issues/42). Mientras tanto, dentro de un asunto abierto la página que firma enseña lo de las reglas nuevas, y la instancia rechaza lo que las del asunto no admiten ([votaciones#41](https://github.com/asociacionmycelium/votaciones/issues/41)).
+**Desde la versión 0.7.0 de la plataforma ([D48](https://github.com/asociacionmycelium/votaciones/blob/main/docs/decisiones.md), [votaciones#38](https://github.com/asociacionmycelium/votaciones/issues/38)), estas reglas se pueden cambiar aunque el órgano tenga asuntos abiertos.** Cada asunto abierto sigue hasta el acta con las reglas que citó al abrirse, y las nuevas valen para los asuntos que se abran después. Al arrancar, la instancia avisa en su registro de cada asunto que sigue con otras reglas. **Una excepción:** el cargo que da fe de las passkeys (`credenciales.da_fe`) se cambia solo cuando el órgano no tiene asuntos abiertos, mientras no se arregle [votaciones#42](https://github.com/asociacionmycelium/votaciones/issues/42). Desde la versión 0.8.0, la página que firma también usa dentro de un asunto abierto las reglas que citó al abrirse ([votaciones#41](https://github.com/asociacionmycelium/votaciones/issues/41)).
 
 ## Interpretaciones
 
@@ -25,15 +25,17 @@ Los Estatutos no lo dicen todo, y el modelo de reglas no admite valores por defe
 - **Sin quórum:** si en el acuerdo por escrito no votan bastantes miembros antes del cierre, el acta dice «sin quórum, no hay acuerdo» y el asunto termina. Para volver a intentarlo se abre otro, por escrito o en sesión. Los Estatutos no prevén ni una prórroga ni una segunda convocatoria para la Junta.
 - **Quién da fe de las passkeys** de cada miembro (las altas y las bajas): la Secretaría-Tesorería, que custodia la documentación y los libros (art. 25).
 - **El acta** recoge todo lo que la plataforma sabe poner, también el voto de cada cargo y que nadie se opuso al procedimiento escrito. Es lo que recomienda el [análisis](../analisis/votacion-electronica-y-actas.md), apartado 5.
+- **Quién firma el acta:** la levanta la Secretaría-Tesorería (art. 25) y la visa la Presidencia (art. 23). Desde la versión 0.8.0 de la plataforma ([votaciones#39](https://github.com/asociacionmycelium/votaciones/issues/39)), la instancia solo acepta la firma de quien tiene ese cargo en el censo del asunto, y la verificación da cualquier otra como fallo.
 
 **Asamblea General:**
 - **El empate:** los Estatutos no lo regulan. Con «más votos a favor que en contra» (art. 14.1), un empate no llega a la mayoría, y la propuesta se rechaza.
 - **Si todos están afectados por un conflicto:** el art. 28.3 solo lo dice de la Junta. Aquí la propuesta se rechaza.
 - **La reunión sin convocatoria:** los Estatutos no la prevén para la Asamblea.
 - **El voto** es nominal: la plataforma todavía no hace voto secreto. El acta no recoge el voto de cada socio.
+- **Quién firma el acta:** los mismos cargos de la Junta, porque quienes tienen la Presidencia y la Secretaría-Tesorería actúan como presidente y secretario de la Asamblea (art. 13.3).
 
 **Lo que las reglas no recogen:**
-- La sustitución de la Presidencia (art. 20): el cargo lo tiene quien figura en la composición del órgano en la plataforma.
+- La sustitución de la Presidencia (art. 20): el cargo lo tiene quien figura en la composición del órgano en la plataforma. Un cambio de composición no cambia el censo de los asuntos ya abiertos: en ellos, el acta la visa quien tenía la Presidencia al abrirse. Si no puede, el asunto se queda sin acta visada hasta que la plataforma recoja la sustitución ([votaciones#43](https://github.com/asociacionmycelium/votaciones/issues/43)).
 - Quién es miembro y qué cargo ocupa. Son datos de la instancia, no de estas reglas, y nunca van en git.
 
 ## Comprobarlas

@@ -12,39 +12,48 @@ Para cualquier cosa sobre tus datos, escríbenos a [administracion@asociacionmyc
 
 Cuando abres la página, tu navegador se la pide a Cloudflare. Cloudflare ve tu dirección IP y los datos técnicos de la petición: la hora, la página pedida y lo que tu navegador cuenta de sí mismo. Los usa para hacerte llegar la página y para protegerla de ataques y de bots.
 
-Lo hacemos por interés legítimo (art. 6.1.f del RGPD): que la página esté disponible y no la tumben. No hace falta que nos des nada más, y sin esos datos técnicos la página no te puede llegar.
+Lo hacemos por interés legítimo (art. 6.1.f del RGPD): que la página esté disponible y no la tumben. No es una obligación legal ni de ningún contrato: no hace falta que nos des nada más, y sin esos datos técnicos la página no te puede llegar.
 
-Nuestro servidor no recibe tu IP. Solo guarda un registro de cada petición con la hora, la ruta, si salió bien y cuánto ocupó: nada que diga quién eres.
+Nuestro servidor no recibe tu IP. De cada petición solo apunta la hora, el método, la página pedida (sin lo que va detrás de `?`), si salió bien, cuánto ocupó y cuánto tardó. No apunta tu IP, ni tu navegador, ni de qué página vienes. Lo usamos para saber si la página funciona bien.
 
-No hacemos perfiles ni tomamos decisiones automáticas sobre nadie.
+La asociación no hace perfiles ni toma decisiones automáticas sobre nadie. Cloudflare sí evalúa de forma automática cada visita para distinguir a las personas de los bots; si la tuya le parece de un bot, te pide una comprobación antes de enseñarte la página (lo explicamos en «Cookies»).
 
 ## Quién más los trata
 
-Solo Cloudflare, Inc., como encargado del tratamiento, con el [acuerdo de encargo](https://www.cloudflare.com/cloudflare-customer-dpa/) que forma parte de su contrato. No damos tus datos a nadie más.
+Solo Cloudflare, Inc., que trata los datos de dos formas:
 
-Cloudflare está en Estados Unidos, así que tus datos pueden salir de la Unión Europea. Esa transferencia se ampara en la decisión de adecuación del Marco de Privacidad de Datos UE-EE. UU. (Decisión de Ejecución (UE) 2023/1795), en la que Cloudflare está [certificada](https://www.dataprivacyframework.gov/participant/5666). Si esa certificación decayera, su contrato prevé cláusulas contractuales tipo.
+- Como encargado de la asociación, para el registro de visitas que la asociación ve en su panel, con el [acuerdo de encargo](https://www.cloudflare.com/cloudflare-customer-dpa/) que forma parte de su contrato.
+- Por su cuenta, como responsable, para hacer funcionar y proteger su red, incluida la detección de bots, según su [política de privacidad](https://www.cloudflare.com/privacypolicy/). Ese tratamiento lo decide Cloudflare y se rige por esa política.
+
+No damos tus datos a nadie más.
+
+Cloudflare está en Estados Unidos, así que tus datos pueden salir de la Unión Europea. Esa transferencia se ampara en la decisión de adecuación del Marco de Privacidad de Datos UE-EE. UU. (Decisión de Ejecución (UE) 2023/1795), en la que Cloudflare está [certificada](https://www.dataprivacyframework.gov/participant/5666). Si esa certificación decayera, el acuerdo de encargo prevé cláusulas contractuales tipo para lo que Cloudflare trata por encargo nuestro.
 
 ## Cuánto tiempo
 
-Nuestro registro de peticiones no identifica a nadie, y además no dura: se borra cuando ocupa demasiado y con cada versión nueva de la página.
+Nuestro registro de peticiones no dura: se borra cuando ocupa demasiado y con cada versión nueva de la página.
 
-Cloudflare guarda los datos de las peticiones mientras los necesita para prestar el servicio y cumplir sus obligaciones, según su contrato y su [política de privacidad](https://www.cloudflare.com/privacypolicy/). En su panel, la asociación puede ver los de los últimos 31 días como mucho.
+Cloudflare guarda los datos de las peticiones el tiempo que fijan su contrato y su [política de privacidad](https://www.cloudflare.com/privacypolicy/). En su panel, la asociación puede consultar los de los últimos 31 días como mucho: es lo que la asociación puede ver, no lo que Cloudflare guarda.
 
 ## Cookies
 
 La asociación no pone ninguna. Como la página está protegida contra bots, Cloudflare puede poner dos cookies de seguridad, sobre todo si tu visita le parece de un bot y te enseña una comprobación antes de la página:
 
 - `__cf_bm`: sirve para calcular si la visita es de un bot. Va cifrada, es distinta en cada sitio web y caduca tras 30 minutos sin actividad.
-- `cf_clearance`: guarda que tu navegador ya pasó la comprobación, para no repetírtela. Dura 30 minutos.
+- `cf_clearance`: guarda que tu navegador ya pasó la comprobación, para no repetírtela. Por defecto, Cloudflare la hace durar 30 minutos.
 
-No sirven para analítica ni para publicidad. Según Cloudflare, `cf_clearance` es necesaria para llegar a la página.
+No sirven para analítica ni para publicidad. Según Cloudflare, las dos son estrictamente necesarias para el servicio que le pide la asociación: proteger la página.
 
 ## Tus derechos
 
 Puedes pedirnos acceder a tus datos, rectificarlos, suprimirlos o limitar su tratamiento. Escríbenos a [administracion@asociacionmycelium.org](mailto:administracion@asociacionmycelium.org).
 
+La portabilidad no se aplica aquí: el tratamiento se basa en el interés legítimo, no en tu consentimiento ni en un contrato (art. 20.1 del RGPD).
+
 **También puedes oponerte a este tratamiento en cualquier momento**, por motivos relacionados con tu situación particular.
 
-Como no guardamos tu IP, puede que no sepamos qué datos son tuyos. Si es así, te lo diremos, y nos puedes dar algo más que nos permita encontrarlos.
+Nuestro servidor no guarda tu IP, pero en el panel de Cloudflare la asociación puede ver la de las visitas de los últimos 31 días. Si nos escribes dentro de ese plazo, puede que encontremos tus datos; si no, puede que no sepamos cuáles son tuyos. Si es así, te lo diremos, y nos puedes dar algo más que nos permita encontrarlos.
 
-Si crees que no tratamos bien tus datos, puedes reclamar ante la [Agencia Española de Protección de Datos](https://www.aepd.es/) o ante la autoridad de control del país de la Unión Europea donde vivas o trabajes.
+Para lo que Cloudflare trata por su cuenta, también puedes dirigirte a Cloudflare, como explica su política de privacidad.
+
+Si crees que no tratamos bien tus datos, puedes reclamar ante la [Agencia Española de Protección de Datos](https://www.aepd.es/) o ante la autoridad de control del país de la Unión Europea donde vivas, trabajes o creas que se produjo la infracción.

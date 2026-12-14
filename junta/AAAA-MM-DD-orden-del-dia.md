@@ -87,8 +87,10 @@ La Junta Directiva ratifica la creación de la organización asociacionmycelium 
 Tipo: `acuerdo` (art. 22.1)
 
 ```text
-La Junta Directiva designa a la persona que ocupa la Secretaría-Tesorería como segunda owner de la organización asociacionmycelium en GitHub, con membresía privada, para que la organización no dependa de una sola cuenta.
+La Junta Directiva ratifica que la persona que ocupa la Vicepresidencia sea la segunda owner de la organización asociacionmycelium en GitHub, con membresía privada, para que la organización no dependa de una sola cuenta. La Presidencia le dio ese rol el 14/12/2026.
 ```
+
+La Vicepresidencia sustituye a la Presidencia (arts. 20 y 24), y la otra persona owner es la que gestiona el acceso a GitHub si cambia la Presidencia.
 
 #### 9. Licencias de los textos y del software (P-003)
 

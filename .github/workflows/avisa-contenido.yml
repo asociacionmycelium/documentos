@@ -1,0 +1,39 @@
+# Lanza el workflow `contenido` de transparencia con cada push a main (transparencia#93, D38): un
+# cambio firmado aquí llega a la página en minutos, sin esperar al cron de allí, que GitHub no
+# lanza a su hora.
+#
+# El token es de una GitHub App de la organización, instalada solo en transparencia: dura una hora,
+# vale solo para ese repositorio y solo con `actions: write`. Con él solo se puede lanzar
+# `contenido` tal como está en el main de transparencia, que no admite entradas: lo que se publica
+# lo sigue decidiendo allí la puerta de firmas. Ver transparencia/web/README.md, «Cuándo se ejecuta».
+#
+# La App va en la variable CONTENIDO_APP_CLIENT_ID y su clave privada en el secreto
+# CONTENIDO_APP_KEY. Sin la variable, el job no corre.
+name: avisa-contenido
+
+on:
+  push:
+    branches: [main]
+
+permissions: {}
+
+jobs:
+  lanza:
+    name: lanza contenido en transparencia
+    if: vars.CONTENIDO_APP_CLIENT_ID != ''
+    runs-on: ubuntu-latest
+    permissions: {}
+    steps:
+      - name: Token de la App
+        id: token
+        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
+        with:
+          client-id: ${{ vars.CONTENIDO_APP_CLIENT_ID }}
+          private-key: ${{ secrets.CONTENIDO_APP_KEY }}
+          owner: asociacionmycelium
+          repositories: transparencia
+          permission-actions: write
+      - name: Lanza contenido
+        env:
+          GH_TOKEN: ${{ steps.token.outputs.token }}
+        run: gh workflow run contenido.yml --repo asociacionmycelium/transparencia --ref main

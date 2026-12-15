@@ -6,10 +6,10 @@ Las reglas que aplica la plataforma están en [`votaciones/junta-directiva.yaml`
 
 ## 0. Qué hacemos y cuánto dura
 
-- **El asunto:** P-003, de tipo `acuerdo`, por escrito y sin sesión (art. 27.3). Su propuesta es la del asunto 9 del [borrador del orden del día](AAAA-MM-DD-orden-del-dia.md):
+- **El asunto:** P-003, de tipo `acuerdo`, por escrito y sin sesión (art. 27.3). Va solo, antes que el lote del [borrador del orden del día](AAAA-MM-DD-orden-del-dia.md). Su propuesta, la de P-003 en [`pendientes.md`](pendientes.md):
 
   ```text
-  La Junta Directiva ratifica las licencias de la Asociación: CC BY-SA 4.0 para los textos institucionales y AGPL-3.0-or-later para el software.
+  La Junta Directiva ratifica las licencias con las que la Asociación publica sus textos y su software: CC BY-SA 4.0 para los textos institucionales y AGPL-3.0-or-later para el software y la documentación que lo acompaña.
   ```
 
 - **Quién hace qué:**
@@ -121,6 +121,8 @@ La instancia abre la votación sola cuando acaba la deliberación (puede tardar 
 
 **El quórum:** la Junta tiene tres miembros, y hace falta que voten más de la mitad, **al menos dos** (la abstención cuenta como asistencia). Si no votan dos antes del cierre, el acta dice que no hay quórum ni acuerdo, y habría que abrir otro asunto. **El acuerdo** sale con más votos a favor que en contra (art. 21.2 y la interpretación de [`votaciones/README.md`](../votaciones/README.md)).
 
+**Si hay empate** (por ejemplo, uno a favor, uno en contra y una abstención), la instancia abre sola una segunda votación de 48 horas, y cada cargo vuelve a votar (art. 21.3). Si el empate sigue, el acta dice que el asunto se eleva a la Asamblea General, que es quien decide. La Asamblea aún no está en la plataforma: mientras tanto, decide fuera de ella.
+
 ## 9. El acta (la Secretaría-Tesorería y la Presidencia)
 
 Al cerrarse la votación, la instancia hace el recuento y escribe el acta.
@@ -133,6 +135,7 @@ Con las dos firmas, el acta queda visada y entra en el libro de actas de la Junt
 ## 10. Comprobar el asunto sin la plataforma (cada cargo, sin ayuda)
 
 1. En «Guardar una copia», descarga los ficheros: el asunto, el acta, el registro del órgano y tus justificantes.
+   La Secretaría-Tesorería, que custodia los libros (art. 25), guarda su copia de estos ficheros y del libro de actas («Descargar el libro (JSON)»).
 2. Quien opera la instancia os manda la página de verificación (`verificar.html`), con su SHA-256 publicado. Ábrela en el navegador: funciona sin conexión.
 3. Elige los ficheros descargados, o suéltalos en la página, y lee el resultado. Tiene que dar el asunto por bueno y decir que tus justificantes coinciden.
 4. Si dice que algo no cuadra, guarda los ficheros y avisa a los otros dos cargos.

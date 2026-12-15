@@ -13,8 +13,8 @@
 ## Antes de abrir el primer asunto (fuera de la plataforma)
 
 1. Cada cargo recibe y conoce las notas «Para conocer» de P-014: quién ve el tráfico y la base de datos de la instancia, las reglas de la Junta en la plataforma y la conservación provisional.
-2. La prueba de uso de la plataforma y el acuerdo ficticio con los tres cargos (votaciones #20 y #1). Si se ve algo que cambie las reglas, se corrigen antes de seguir.
-3. La constitución de la Junta en la plataforma, firmada por todos sus miembros, y las passkeys de cada uno, con la fe de la Secretaría-Tesorería (art. 25).
+2. **P-003, las licencias, como primer asunto real en la plataforma**, fuera de este lote: los tres cargos, por escrito y sin sesión, solos, con la guía [`primer-asunto-en-la-plataforma.md`](primer-asunto-en-la-plataforma.md). Sustituye al acuerdo ficticio y hace de prueba de uso (votaciones #1 y #20). Lo que apunten las hojas de cada cargo (paso 11 de la guía) se revisa antes de seguir; si cambia las reglas, se corrigen antes de abrir este lote.
+3. La constitución de la Junta en la plataforma, firmada por todos sus miembros, y las passkeys de cada uno, con la fe de la Secretaría-Tesorería (art. 25), se hacen con P-003 (pasos 2 a 4 de la guía). Para este lote ya están hechas: no se repiten.
 
 ## Primera parte: la herramienta
 
@@ -23,10 +23,10 @@
 Tipo: `acuerdo` (arts. 22.1 y 27)
 
 ```text
-La Junta Directiva acuerda deliberar y votar sus asuntos en la plataforma de votaciones de la Asociación, con las reglas del fichero votaciones/junta-directiva.yaml del repositorio documentos vigentes al abrir cada asunto, y llevar el libro de actas (art. 44.1) en soporte electrónico, con firma electrónica (art. 27.4) y una prueba de integridad sellada en el tiempo, sin datos personales en ninguna cadena pública. El acta y el voto firmado de cada cargo se conservan sin límite hasta que la Junta fije un plazo junto con el registro de actividades de tratamiento (P-013). Cualquier miembro puede pedir que un asunto se trate en sesión oponiéndose al procedimiento escrito.
+La Junta Directiva acuerda deliberar y votar sus asuntos en la plataforma de votaciones de la Asociación, con las reglas del fichero votaciones/junta-directiva.yaml del repositorio documentos vigentes al abrir cada asunto, y llevar el libro de actas (art. 44.1) en soporte electrónico, empezando por el acta del asunto P-003, con firma electrónica (art. 27.4) y una prueba de integridad sellada en el tiempo, sin datos personales en ninguna cadena pública. El acta y el voto firmado de cada cargo se conservan sin límite hasta que la Junta fije un plazo junto con el registro de actividades de tratamiento (P-013). Cualquier miembro puede pedir que un asunto se trate en sesión oponiéndose al procedimiento escrito.
 ```
 
-Es el primer asunto real de la plataforma. Los Estatutos ya permiten el voto electrónico y el acuerdo sin sesión (arts. 27.2 y 27.3): lo que se acuerda aquí es la herramienta concreta y el libro de actas. Si alguien se opone, el asunto pasa a sesión, y los de la segunda parte esperan a que se resuelva.
+Es el primer asunto de este lote; antes ya se habrá tratado P-003 (ver «Antes de abrir el primer asunto»). Los Estatutos ya permiten el voto electrónico y el acuerdo sin sesión (arts. 27.2 y 27.3): lo que se acuerda aquí es la herramienta concreta y el libro de actas. El libro empieza con el acta de P-003, que se trató antes que este acuerdo; la Secretaría-Tesorería guarda una copia descargada (art. 25), y si este asunto no se adopta, esa acta se pasa al libro que se elija. Si alguien se opone, el asunto pasa a sesión, y los de la segunda parte esperan a que se resuelva.
 
 ## Segunda parte: los demás asuntos
 
@@ -92,15 +92,7 @@ La Junta Directiva ratifica que la persona que ocupa la Vicepresidencia sea la s
 
 La Vicepresidencia sustituye a la Presidencia (arts. 20 y 24), y la otra persona owner es la que gestiona el acceso a GitHub si cambia la Presidencia.
 
-#### 9. Licencias de los textos y del software (P-003)
-
-Tipo: `acuerdo` (art. 6.1)
-
-```text
-La Junta Directiva ratifica las licencias de la Asociación: CC BY-SA 4.0 para los textos institucionales y AGPL-3.0-or-later para el software.
-```
-
-#### 10. Ratificación de las decisiones D1 a D49 (P-005)
+#### 9. Ratificación de las decisiones D1 a D49 (P-005)
 
 Tipo: `acuerdo`
 
@@ -110,7 +102,7 @@ La Junta Directiva ratifica las decisiones D1 a D49 del registro de decisiones d
 
 Si en la deliberación algún miembro quiere dejar fuera alguna decisión, la propuesta se corrige antes de votar, y esa decisión va en un asunto aparte.
 
-#### 11. Qué se publica de cada asunto de la Junta (P-006)
+#### 10. Qué se publica de cada asunto de la Junta (P-006)
 
 Tipo: `acuerdo`
 
@@ -120,7 +112,7 @@ La Junta Directiva acuerda publicar, en el repositorio documentos y en la págin
 
 Los plazos de siete y treinta días son una propuesta: se pueden cambiar en la deliberación.
 
-#### 12. Datos básicos de la Junta en los asistentes de IA (P-010)
+#### 11. Datos básicos de la Junta en los asistentes de IA (P-010)
 
 Tipo: `acuerdo` (art. 22.1)
 
@@ -130,7 +122,7 @@ La Junta Directiva acuerda que los asistentes de IA de la Junta puedan leer en O
 
 El consentimiento de cada persona no se vota: se pide después, a cada una por separado.
 
-#### 13. Acceso de IA a Odoo: administración de las aplicaciones (P-011)
+#### 12. Acceso de IA a Odoo: administración de las aplicaciones (P-011)
 
 Tipo: `acuerdo` (arts. 22.1, 25 y 44.1)
 
@@ -140,7 +132,7 @@ La Junta Directiva acuerda mantener el acceso de IA a Odoo como administrador de
 
 La idea: la IA quita el trabajo mecánico, con menos margen de error que a mano, y una persona certifica que está bien. Cómo se hace en Odoo esa conformidad (borradores que valida la Secretaría-Tesorería, una revisión de lo conciliado, o las dos) se concreta al instalar la contabilidad, que aún no está instalada. Si no se adopta, se abre otro asunto con la regla anterior: la IA solo deja borradores que contabiliza una persona.
 
-#### 14. Contenido de la página y su publicación (P-012)
+#### 13. Contenido de la página y su publicación (P-012)
 
 Tipo: `acuerdo` (art. 22.1)
 
@@ -148,7 +140,7 @@ Tipo: `acuerdo` (art. 22.1)
 La Junta Directiva aprueba el contenido actual de la página de la Asociación en asociacionmycelium.org, acuerda que se mantenga publicada y que pueda aparecer en los buscadores.
 ```
 
-#### 15. Privacidad de la página y cookies de seguridad (P-012)
+#### 14. Privacidad de la página y cookies de seguridad (P-012)
 
 Tipo: `acuerdo` (art. 22.1)
 
@@ -158,7 +150,7 @@ La Junta Directiva aprueba el texto de privacidad de la página (privacidad.md d
 
 En P-012 consta lo que no está verificado: si esas cookies quedan exentas del consentimiento y si la norma de cookies alcanza a una web sin actividad económica.
 
-#### 16. Información general en el pie de la página (P-012)
+#### 15. Información general en el pie de la página (P-012)
 
 Tipo: `acuerdo` (art. 22.1)
 
@@ -166,7 +158,7 @@ Tipo: `acuerdo` (art. 22.1)
 La Junta Directiva acuerda que el pie de la página de la Asociación lleve una información general voluntaria con la denominación, el NIF y el correo administracion@asociacionmycelium.org, sin domicilio.
 ```
 
-#### 17. Consentimiento de las personas socias para publicar su condición (P-009)
+#### 16. Consentimiento de las personas socias para publicar su condición (P-009)
 
 Tipo: `acuerdo`
 
@@ -176,7 +168,7 @@ La Junta Directiva acuerda que en el alta se pida a cada persona socia, de forma
 
 Qué se publica («el nombre con el que quiera aparecer»: un alias, el nombre de pila o el nombre completo) lo decide cada persona, para exponer solo lo que quiera. Se puede cambiar en la deliberación.
 
-#### 18. Registro de actividades de tratamiento (P-013)
+#### 17. Registro de actividades de tratamiento (P-013)
 
 Tipo: `acuerdo` (art. 22.1)
 
@@ -186,7 +178,7 @@ La Junta Directiva acuerda llevar un registro de actividades de tratamiento de d
 
 La Presidencia lo propone porque hoy lleva la parte técnica: la página, Odoo y la plataforma de votaciones. Para conocer: la UE tramita una reforma del apartado del RGPD que exime del registro a las organizaciones pequeñas (procedimiento 2025/0130(COD), aprobado en primera lectura por el Parlamento Europeo el 24/11/2026, pendiente del Consejo, cotejado el 10/12/2026). Hasta que se publique, rige el texto actual. Si la reforma quita la obligación a la Asociación, el registro sigue sirviendo para fijar los plazos de conservación.
 
-#### 19. Proyecto de software de votaciones (P-015)
+#### 18. Proyecto de software de votaciones (P-015)
 
 Tipo: `acuerdo` (art. 22.1)
 
@@ -196,6 +188,7 @@ La Junta Directiva acuerda que la plataforma de votaciones sea un proyecto de so
 
 ## Fuera de este procedimiento
 
+- **P-003**, las licencias: se trata antes, solo, como primer asunto real en la plataforma (punto 2 de «Antes de abrir el primer asunto»).
 - **P-007**, la política de contribuciones: hasta la primera contribución externa.
 - **P-008**, la composición de la Junta en la página: después de la inscripción.
-- **Los consentimientos del asunto 12:** cada persona por separado, después del acuerdo.
+- **Los consentimientos del asunto 11:** cada persona por separado, después del acuerdo.

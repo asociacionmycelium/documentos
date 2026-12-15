@@ -47,10 +47,25 @@ Las reglas que aplica la plataforma están en [`votaciones/junta-directiva.yaml`
 
 ## 2. Crear la passkey (cada cargo)
 
-1. Abre «¿Es tu primera vez? Crea tu passkey».
-2. Escribe tu **seudónimo**: corto, que los demás reconozcan, **sin tu nombre real ni tu cargo**. Sale en la lista de quien vota, en cada voto, en el acta y en los ficheros que cualquiera puede descargar. Después de la constitución no se puede cambiar.
-3. Pulsa «Crear la passkey». Tu dispositivo te pide la huella, la cara o el PIN.
-4. Pulsa «Copiar el enlace» o «Compartir» y manda el enlace a quien opera la instancia. El enlace lleva tu seudónimo y la parte pública de la passkey: no da acceso a nada.
+**Qué es una passkey.** Es la llave con la que entras en la plataforma y firmas. No es una contraseña: no la escribes ni la recuerdas. La guarda tu dispositivo, y para usarla lo desbloqueas como siempre, con la huella, la cara o el PIN. Nadie más puede usarla, tampoco quien opera la instancia. A la plataforma solo llega su parte pública, que sirve para comprobar tus firmas.
+
+**Antes de crearla:**
+- Elige **un dispositivo**, el que vas a usar para votar: el móvil es lo más cómodo. Desde ese momento, entras y firmas siempre desde él.
+- Ese dispositivo tiene que tener bloqueo de pantalla (huella, cara, PIN o patrón) y un navegador al día.
+- La passkey vale **solo para esta instancia**. Si alguna vez creaste otra en una instancia de prueba, aquí no sirve: crea una nueva.
+
+**Cómo se crea:**
+
+1. Abre el enlace de la instancia en ese dispositivo y pulsa «¿Es tu primera vez? Crea tu passkey».
+2. Escribe tu **seudónimo**: corto, que los demás reconozcan, **sin tu nombre real ni tu cargo**. Por ejemplo, una palabra o un apodo que solo la Junta asocie contigo. Sale en la lista de quien vota, en cada voto, en el acta y en los ficheros que cualquiera puede descargar. Después de la constitución no se puede cambiar.
+3. Pulsa «Crear la passkey». El dispositivo te pide la huella, la cara o el PIN.
+   - Si te pregunta **dónde guardarla**, elige el propio dispositivo o su gestor de contraseñas (el de tu cuenta del móvil). Así, si cambias de móvil, la passkey pasa al nuevo con tu cuenta.
+   - Si te enseña un **código QR** o te pide otro dispositivo, cancela: quiere guardarla en otro aparato. Vuelve a abrir el enlace en el dispositivo en el que la quieres.
+   - Si da un error, apúntalo en tu hoja (paso 11) y vuelve a probar. Si sigue fallando, avisa a quien opera la instancia.
+4. La página te enseña un enlace. Pulsa «Copiar el enlace» o «Compartir» y mándaselo a quien opera la instancia por correo o por mensaje. El enlace lleva tu seudónimo y la parte pública de la passkey: no da acceso a nada, y no es secreto.
+5. **No borres la passkey** del dispositivo ni de tu gestor de contraseñas. Si la pierdes, el paso 12 dice qué hacer.
+
+**Hasta que tu passkey esté en el borrador, no puedes entrar.** Si pulsas «Entrar con mi passkey» antes de que quien opera ponga tu passkey en el borrador, la página dice que la instancia no conoce esa passkey. Es normal: espera a su aviso (paso 3).
 
 **Si quien opera la instancia es uno de los cargos**, crea aquí una passkey de miembro **distinta** de la que usa para operar. La de operar no puede entrar en la constitución: lo que lleve su autenticador quedaría en el registro, en los votos y en el acta. Para entrar, la página deja elegir en «Con qué passkey».
 

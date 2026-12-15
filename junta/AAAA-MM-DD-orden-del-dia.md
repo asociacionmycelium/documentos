@@ -45,7 +45,7 @@ La Presidencia da cuenta de que el manifiesto y los Estatutos están publicados 
 Tipo: `dar_cuenta`
 
 ```text
-La Presidencia da cuenta del registro de decisiones de diseño de la plataforma de transparencia, de D1 a D48, en el fichero docs/01-vision-y-decisiones.md del repositorio transparencia, en el commit <commit al abrir>, y de las notas "Para conocer" del asunto P-005 de junta/pendientes.md del repositorio documentos.
+La Presidencia da cuenta del registro de decisiones de diseño de la plataforma de transparencia, de D1 a D49, en el fichero docs/01-vision-y-decisiones.md del repositorio transparencia, en el commit <commit al abrir>, y de las notas "Para conocer" del asunto P-005 de junta/pendientes.md del repositorio documentos.
 ```
 
 #### 4. Asistentes de IA por cargo y acceso de IA a Odoo (P-010)
@@ -100,12 +100,12 @@ Tipo: `acuerdo` (art. 6.1)
 La Junta Directiva ratifica las licencias de la Asociación: CC BY-SA 4.0 para los textos institucionales y AGPL-3.0-or-later para el software.
 ```
 
-#### 10. Ratificación de las decisiones D1 a D48 (P-005)
+#### 10. Ratificación de las decisiones D1 a D49 (P-005)
 
 Tipo: `acuerdo`
 
 ```text
-La Junta Directiva ratifica las decisiones D1 a D48 del registro de decisiones de diseño de la plataforma de transparencia, tal como están en el fichero docs/01-vision-y-decisiones.md del repositorio transparencia, en el commit <commit al abrir>.
+La Junta Directiva ratifica las decisiones D1 a D49 del registro de decisiones de diseño de la plataforma de transparencia, tal como están en el fichero docs/01-vision-y-decisiones.md del repositorio transparencia, en el commit <commit al abrir>.
 ```
 
 Si en la deliberación algún miembro quiere dejar fuera alguna decisión, la propuesta se corrige antes de votar, y esa decisión va en un asunto aparte.

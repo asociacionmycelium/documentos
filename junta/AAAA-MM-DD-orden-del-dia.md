@@ -199,6 +199,7 @@ Para conocer: está en diseño y todavía no tiene código. Publicar el reposito
 ## Fuera de este procedimiento
 
 - **P-003**, las licencias: se trata antes, solo, como primer asunto real en la plataforma (punto 2 de «Antes de abrir el primer asunto»).
+- **P-017**, las cuentas de 2026: se tratan solas en la plataforma, después de P-003; si el 01/03/2027 no se han abierto, en sesión (arts. 27.1 y 44.2).
 - **P-007**, la política de contribuciones: hasta la primera contribución externa.
 - **P-008**, la composición de la Junta en la página: después de la inscripción.
 - **Los consentimientos del asunto 11:** cada persona por separado, después del acuerdo.

@@ -2,12 +2,14 @@
 
 > **Qué es este documento.** El análisis legal que acompaña al asunto P-014 de la Junta Directiva. Explica qué dicen las normas en vigor sobre cómo la Junta puede reunirse, votar y dejar constancia de sus acuerdos por medios electrónicos. **No es asesoramiento jurídico.**
 >
-> **Cómo leerlo.** Cotejado el 02/12/2026 en fuente primaria: legislación consolidada del BOE (API de datos abiertos), EUR-Lex/Cellar y el texto oficial del Comité Europeo de Protección de Datos (EDPB). Cada apartado separa:
+> **Cómo leerlo.** Cotejado el 02/12/2026 y de nuevo el 20/12/2026 en fuente primaria: legislación consolidada del BOE (API de datos abiertos), EUR-Lex/Cellar y el texto oficial del Comité Europeo de Protección de Datos (EDPB). Cada apartado separa:
 > - **Verificado:** cita literal, con la norma y la fecha de su versión consolidada.
 > - **Interpretación:** lectura propia que no respalda ninguna fuente oficial.
 > - **NO VERIFICADO:** lo que no se ha podido cotejar.
 >
 > Los artículos de los Estatutos se citan después de comprobarlos en [`estatutos.md`](../estatutos.md).
+>
+> Las páginas del Ministerio del Interior se leyeron el 02/12/2026. El 20/12/2026 no se pudieron abrir, así que lo que dicen no está comprobado de nuevo.
 
 ## Resumen
 
@@ -28,16 +30,16 @@
 La Ley 4/2006, de 23 de junio, de Asociaciones de Andalucía, también está vigente ([BOE-A-2006-14195](https://www.boe.es/buscar/act.php?id=BOE-A-2006-14195), sin modificaciones). Su art. 1.2: «El ámbito de aplicación de esta Ley se extiende a las asociaciones que desarrollan sus actividades principalmente en Andalucía y no están reguladas en ninguna legislación específica, sin perjuicio de lo dispuesto en su disposición final primera».
 
 **Interpretación.**
-- Los Estatutos fijan como ámbito «todo el territorio del Estado» (art. 8). Por eso se aplica la LO 1/2002 entera y no la ley andaluza.
-- Lo que decide la ley aplicable es dónde actúa de verdad la asociación, no el registro en el que esté inscrita. Si en la práctica actuara casi solo en Andalucía, habría que revisarlo.
-- Aunque se aplicara la ley andaluza, no cambiaría lo esencial. Su art. 14.4 dice que el acta la firma la Secretaría con el visto bueno de la Presidencia, y eso ya está en los Estatutos (arts. 23 y 25). Su art. 11.2 remite el voto electrónico a «la forma que reglamentariamente se establezca», y no consta ese reglamento: el análisis del BOE no registra ningún desarrollo, y el único reglamento andaluz de asociaciones (Decreto 152/2002) es anterior a la ley y no regula el voto electrónico.
+- Los Estatutos fijan como ámbito «todo el territorio del Estado» (art. 8). Por eso se parte de la LO 1/2002 (disposición final primera, apartado 5) y no de la ley andaluza.
+- Las dos leyes atienden a dónde desarrolla principalmente sus actividades la asociación (LO 1/2002, art. 25.1.a; Ley 4/2006, art. 1.2). Eso no se ha verificado. Si en la práctica actuara casi solo en Andalucía, habría que revisarlo.
+- Con lo cotejado, aunque se aplicara la ley andaluza no parece que cambiara lo esencial. Su art. 14.4 dice que el acta la firma la Secretaría con el visto bueno de la Presidencia, y eso ya está en los Estatutos (arts. 23 y 25). Su art. 11.2 remite el voto electrónico a «la forma que reglamentariamente se establezca», y no consta ese reglamento: el análisis del BOE no registra ningún desarrollo, y el único reglamento andaluz de asociaciones (Decreto 152/2002) es anterior a la ley y no regula el voto electrónico. No se han cotejado el BOJA ni la Ley andaluza 6/2025, del Tercer Sector de Acción Social (NO VERIFICADO).
 - La inscripción en el Registro Nacional sigue en trámite.
 
 ## 2. Reuniones en línea, voto electrónico y acuerdos sin sesión
 
 **Verificado (LO 1/2002, texto consolidado citado en el apartado 1).**
 - Art. 7.1.h: los Estatutos deben regular «la forma de deliberar, adoptar y ejecutar sus acuerdos y las personas o cargos con facultad para certificarlos».
-- Art. 11.2: «En cuanto a su régimen interno, las asociaciones habrán de ajustar su funcionamiento a lo establecido en sus propios Estatutos, siempre que no estén en contradicción con las normas de la presente Ley Orgánica y con las disposiciones reglamentarias que se dicten para la aplicación de la misma».
+- Art. 11.2: «En cuanto a su régimen interno, las asociaciones habrán de ajustar su funcionamiento a lo establecido en sus propios Estatutos, siempre que no estén en contradicción con las normas de la presente Ley Orgánica y con las disposiciones reglamentarias que se dicten para la aplicación de la misma». El BOE anota en la disposición final primera, apartado 2, que la STC 133/2006 anuló esa disposición «en cuanto hace referencia al art. 7.1 i) y al art. 11.2, este último en el concreto inciso "y con las disposiciones reglamentarias que la desarrollen"». Qué alcance tiene esa sentencia para esta asociación: NO VERIFICADO.
 - Art. 2.5: «La organización interna y el funcionamiento de las asociaciones deben ser democráticos, con pleno respeto al pluralismo».
 - Búsqueda en todo el texto vigente: no hay ninguna regla sobre reuniones telemáticas, voto electrónico ni acuerdos sin sesión. La ley ni lo exige ni lo prohíbe. Las reglas supletorias del art. 12 no regulan cómo se reúne ni cómo vota el órgano de representación: la letra a) fija sus facultades y las letras b) a d) tratan la Asamblea.
 
@@ -74,7 +76,7 @@ La página del Ministerio citada en el apartado 2 reproduce la misma lista.
 **Verificado (LO 1/2002).**
 - Art. 28.2.a: en el Registro se deposita «el acta fundacional y aquéllas en que consten acuerdos que modifiquen los extremos registrales o pretendan introducir nuevos datos en el Registro».
 - Art. 14.1: las asociaciones han de «recoger en un libro las actas de las reuniones de sus órganos de gobierno y representación».
-- Art. 14.2: «Los asociados podrán acceder a toda la documentación que se relaciona en el apartado anterior, a través de los órganos de representación, […]».
+- Art. 14.2: «Los asociados podrán acceder a toda la documentación que se relaciona en el apartado anterior, a través de los órganos de representación, en los términos previstos en la Ley Orgánica 15/1999 […]». Esa ley la derogó la LO 3/2018 ([BOE-A-2018-16673](https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673), disposición derogatoria única, apartado 1), «sin perjuicio de lo previsto en la disposición adicional decimocuarta y en la disposición transitoria cuarta».
 - Art. 14.3: «Las cuentas de la asociación se aprobarán anualmente por la Asamblea General».
 
 **Verificado (RD 949/2015, art. 52.1).** Para inscribir a los titulares de la junta directiva hay que acompañar el acta o el acuerdo en el que conste su designación y su fecha, con: «a) Los datos de identidad y domicilio, si son personas físicas. […] c) Cargos que ostentan dentro del órgano de representación. d) La fecha de la elección o nombramiento de los titulares entrantes. e) La fecha de la revocación y el cese, en su caso, de los titulares salientes f) La firma de los titulares entrantes y, en su caso, de los salientes».
@@ -104,7 +106,7 @@ La página del Ministerio citada en el apartado 2 reproduce la misma lista.
 
 **Verificado: no hay exigencia de firma cualificada para las actas.** Se ha buscado en todo el texto de la LO 1/2002 y del Real Decreto 949/2015. Ninguno dice qué tipo de firma llevan las actas ordinarias ni exige firma cualificada. La LO 1/2002 solo exige firma para el acta fundacional (art. 6.1.d). El Real Decreto 949/2015 sí exige firmas en algunos documentos que se presentan: la de los titulares entrantes y salientes de la junta (art. 52.1.f) y la del presidente y el secretario en el texto de los estatutos modificados (arts. 46.2.b y 50.b).
 
-**Interpretación.** Para el libro de actas rige, por tanto, el art. 27.4 de los Estatutos.
+**Interpretación.** Para el libro de actas rige, por tanto, el art. 27.4 de los Estatutos, que permite la firma electrónica sin fijar su tipo. La Secretaría-Tesorería levanta el acta y la Presidencia la visa (arts. 25 y 23).
 
 **Verificado: lo que se presenta al Registro.** La Ley 39/2015, del Procedimiento Administrativo Común, está vigente. Su texto consolidado es [BOE-A-2015-10565](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565), actualizado el 19/11/2026. El art. 10 lo modificaron el Real Decreto-ley 14/2019 y la Ley 11/2022 ([BOE-A-2022-10757](https://www.boe.es/buscar/act.php?id=BOE-A-2022-10757)), esta última en el apartado 2.c.
 - Art. 14.2: «estarán obligados a relacionarse a través de medios electrónicos con las Administraciones Públicas […] a) Las personas jurídicas».
@@ -117,19 +119,21 @@ La página del Ministerio citada en el apartado 2 reproduce la misma lista.
 - Con uno **cualificado**, «se presumirá que el documento reúne la característica cuestionada y que el servicio de confianza se ha prestado correctamente si figuraba, en el momento relevante a los efectos de la discrepancia, en la lista de confianza de prestadores y servicios cualificados», y la comprobación corre a cargo de quien impugna (apartado 4).
 
 **Interpretación.**
-- **Firma de git.** Una firma de commit en git, con la clave SSH o GPG de la persona, encaja con bastante probabilidad en la firma electrónica simple. Podría ser avanzada si:
+- **Firma de git.** Una firma de commit en git, con la clave SSH o GPG de la persona, encaja con bastante probabilidad en la firma electrónica simple. Solo sería avanzada si cumple las cuatro letras del art. 26.1, por ejemplo si:
   - cada clave es de una sola persona;
   - la vinculación entre clave y persona queda documentada;
   - la clave está en un dispositivo bajo su control exclusivo, como una llave física.
 - **Passkey.** Una passkey sirve para autenticarse, no para firmar un documento, salvo que el sistema la use para firmar el hash del acta.
-- No se ha encontrado ninguna fuente oficial que clasifique estos mecanismos (búsqueda en EUR-Lex y en la web de la AEPD el 02/12/2026). WebAuthn solo aparece en el Reglamento de Ejecución (UE) 2024/2979, como especificación para generar seudónimos en la cartera europea de identidad digital, no como firma.
+- No se ha encontrado ninguna fuente oficial que clasifique estos mecanismos (búsqueda en EUR-Lex y en la web de la AEPD el 02/12/2026). WebAuthn aparecía en el Reglamento de Ejecución (UE) 2024/2979, como especificación para generar seudónimos en la cartera europea de identidad digital, no como firma. El Reglamento de Ejecución (UE) 2026/1731 ([CELEX 32026R1731](https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32026R1731)), en vigor desde el 11/08/2026, lo quitó: «En el artículo 14 se suprime el apartado 1» y «Se suprime el anexo V». Hoy no figura en ninguna norma cotejada.
 - **Consecuencia práctica:**
   - El libro de actas puede firmarse con firma simple o avanzada (Estatutos, art. 27.4). Si alguien impugna un acta, la asociación tendrá que proponer prueba de que es auténtica.
-  - Lo que se presenta al Registro lo firma quien representa a la asociación con un certificado cualificado, como el de la FNMT. Esto incluye la solicitud y el certificado del acta.
+  - Lo que se presenta al Registro lo firma quien representa a la asociación con un sistema que la Administración acepte. Lo más seguro es un certificado cualificado, como el de la FNMT. Esto incluye la solicitud y el certificado del acta, que lleva además las firmas de los titulares entrantes y, en su caso, de los salientes (Real Decreto 949/2015, art. 52.1.f).
 
 **Verificado en parte (sede electrónica del Ministerio del Interior, leída el 02/12/2026).** El trámite [Registro Nacional de Asociaciones: solicitud de trámites sobre asociaciones inscritas](https://sede.interior.gob.es/portal/sede/tramites/detalle-tramite?id=47) pide «Nivel de acceso requerido: 3» y «Permite acceso persona jurídica: Sí». El acceso pasa por la pasarela Cl@ve, que ofrece Cl@ve Móvil (incluye Cl@ve PIN), DNIe o «Cualquier certificado electrónico cualificado», acceso de ciudadanos de la UE y Cl@ve permanente. La página de [sistemas de firma admitidos](https://sede.interior.gob.es/portal/sede/informacion-general/sistema-firmas) dice que «es necesario disponer de un certificado digital reconocido conforme el estándar ITU-T X.509 v3».
 
-**NO VERIFICADO.** Qué sistema de firma se pide dentro del trámite para firmar la solicitud: solo se ve tras iniciar sesión.
+**NO VERIFICADO.**
+- Qué sistema de firma se pide dentro del trámite para firmar la solicitud: solo se ve tras iniciar sesión.
+- Si el enlace del trámite es el que corresponde: en una copia anterior de la página, el procedimiento se llama «Asociaciones- Inscripción de transformación de asociaciones».
 
 ## 5. El acta de un acuerdo sin sesión
 
@@ -137,14 +141,18 @@ La página del Ministerio citada en el apartado 2 reproduce la misma lista.
 - Apartado 1: se deja constancia de «los acuerdos adoptados, expresando el nombre de los socios o, en su caso, de los administradores, y el sistema seguido para formar la voluntad del órgano social de que se trate, con indicación del voto emitido por cada uno de ellos. En este caso, se considerará que los acuerdos han sido adoptados en el lugar del domicilio social y en la fecha de recepción del último de los votos emitidos».
 - Apartado 2: «Si se tratare de acuerdos del órgano de administración adoptados por escrito y sin sesión, se expresará, además, que ningún miembro del mismo se ha opuesto a este procedimiento».
 
-**Interpretación.** Este artículo se dicta para las sociedades mercantiles. A los órganos de las asociaciones solo les alcanzó por remisión de las normas COVID: desde el 18/03/2020 hasta el 31/12/2020 (RDL 8/2020, art. 40.2) y desde el 27/01/2021 durante 2021 (RDL 34/2020, art. 3.4).
+**Verificado (normas COVID citadas en el apartado 2).** El RDL 8/2020, art. 40.2, y el RDL 34/2020, art. 3.4, dicen lo mismo: «Será de aplicación a todos estos acuerdos lo establecido en el artículo 100 del Real Decreto 1784/1996, de 19 de julio, por el que se aprueba el Reglamento del Registro Mercantil, aunque no se trate de sociedades mercantiles». El primero alcanzó a los órganos de gobierno y de administración de las asociaciones desde el 18/03/2020 hasta el 31/12/2020; el segundo, solo a los de administración, desde el 27/01/2021 y durante 2021. Entre el 01/01/2021 y el 26/01/2021 ninguno de los dos lo cubría.
+
+**Interpretación.** Este artículo se dicta para las sociedades mercantiles: habla de socios, administradores y domicilio social. Por lo cotejado, a los órganos de las asociaciones solo les alcanzó por esas remisiones; no se ha buscado otra vía (NO VERIFICADO).
 
 **Interpretación: buena práctica.** Ninguna norma obliga a una asociación a seguirlo, pero el acta de un acuerdo sin sesión de la Junta (art. 27.3 de los Estatutos) debería recoger:
 - el sistema seguido;
 - el voto de cada cargo;
 - la abstención de quien tenga conflicto de intereses (art. 28);
 - la fecha del último voto, que es la fecha del acuerdo;
-- que ningún miembro se opuso al procedimiento escrito.
+- que ningún miembro se opuso al procedimiento escrito;
+- que se alcanzaron el quórum y la mayoría (art. 21.2), contando solo a los miembros no afectados si alguien se abstiene por conflicto de intereses (art. 28.3);
+- la oposición expresa de quien la haga, que le sirve para no responder del acuerdo (LO 1/2002, art. 15.5).
 
 ## 6. Sellos de tiempo y cadenas de bloques
 
@@ -156,21 +164,21 @@ La página del Ministerio citada en el apartado 2 reproduce la misma lista.
 
 **Verificado: Directrices 02/2025 del EDPB sobre cadenas de bloques.** La [versión 2.0](https://www.edpb.europa.eu/system/files/2026-07/edpb_guidelines_202502_blockchain_v2_en.pdf) se adoptó el 07/07/2026 y solo está en inglés.
 - Apdo. 52: si se guarda en la cadena un hash con sal o con clave, «the hash will also be considered personal data», y «the use of unsalted or unkeyed hashes should, in general, not be considered sufficient to guarantee the necessary level of confidentiality protection for storing personal data on a public blockchain». También dice que, borrada la clave o la sal, «the hash should not be linkable to the original data, provided that the algorithm has not been broken, the keys have not been compromised or leaked, and the salt was not leaked or poorly chosen».
-- Apdo. 104: «It is therefore not advisable to register personal data in those forms [clear text, encrypted or hashed] on a blockchain. Instead, personal data in those forms should be stored off-chain».
+- Apdo. 104: «It is therefore not advisable to register personal data in those forms [clear text, encrypted or hashed; el corchete es de este análisis] on a blockchain. Instead, personal data in those forms should be stored off-chain».
 - Apdo. 53: un compromiso criptográfico calculado con un esquema que lo oculta todo («perfectly hiding») deja de servir para nada una vez borrados los datos y su testigo: «It will be neither possible to recover nor to recognise the original personal data».
 - Las Directrices se dictan al amparo del art. 70.1.e del RGPD, que encarga al Comité emitir «directrices, recomendaciones y buenas prácticas».
 
 **Verificado (RGPD, art. 4.1).** Dato personal es «toda información sobre una persona física identificada o identificable», y lo es la persona «cuya identidad pueda determinarse, directa o indirectamente».
 
 **Interpretación.**
-- **OpenTimestamps.** Un sello de OpenTimestamps sobre Bitcoin encaja en la definición de sello de tiempo del art. 3.33 y tiene el efecto mínimo del art. 41.1, pero no la presunción del 41.2. Para un acta importante se puede añadir un sello cualificado.
-- **Qué se ancla.** En una cadena pública nunca se ancla el hash en bruto de un documento con datos personales. Se ancla un compromiso: el hash del documento junto con un valor aleatorio secreto, o un HMAC con clave. El valor o la clave se guardan fuera de la cadena, con el documento. Si se borran, lo anclado queda sin vínculo con nadie, siempre que el algoritmo siga siendo seguro y el valor no se haya filtrado ni esté mal elegido (apdo. 52).
+- **OpenTimestamps.** Un sello de OpenTimestamps sobre Bitcoin encaja en la definición de sello de tiempo del art. 3.33 y tiene el efecto mínimo del art. 41.1, pero no la presunción del 41.2. Que encaje es interpretación: no hay criterio oficial. Para un acta importante se puede añadir un sello cualificado.
+- **Qué se ancla.** En una cadena pública nunca se ancla el hash en bruto de un documento con datos personales. Se ancla un compromiso: el hash del documento junto con un valor aleatorio secreto, o un HMAC con clave. El valor o la clave se guardan fuera de la cadena, con el documento. Si se borran, lo anclado queda sin vínculo con nadie, siempre que el algoritmo siga siendo seguro y el valor no se haya filtrado ni esté mal elegido (apdo. 52). Mientras se conserva el valor secreto, el compromiso sigue siendo dato personal (apdo. 52). Y el sello solo prueba algo mientras se conserve ese valor: el plazo de conservación del secreto decide a la vez cuándo se puede borrar y cuánto dura la prueba.
 - **Las actas que solo nombran cargos también tienen datos personales.** En una Junta de tres, decir «la Presidencia» o «la Secretaría-Tesorería» identifica de forma indirecta a una persona. Por eso la regla del compromiso se aplica también a las actas.
 - **La AEPD.** Su nota técnica «Proof of concept: Blockchain and the right to erasure» (noviembre de 2024, [PDF](https://www.aepd.es/guias/Tech-note-blockchain.pdf)) no analiza el anclaje de compromisos en una cadena pública. Recuerda que «technical impossibility cannot be invoked to justify non-compliance» y que «it must be demonstrated that there is no personal data in the Blockchain/table or in other data structures».
 
 ## 7. El voto nominal y la protección de datos
 
-**Verificado.** El RGPD (Reglamento (UE) 2016/679, [CELEX 32016R0679](https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32016R0679)) no tiene actos modificativos; solo correcciones de errores. Su art. 6.1 admite, entre otras bases:
+**Verificado.** El RGPD (Reglamento (UE) 2016/679, [CELEX 32016R0679](https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32016R0679)) no tiene actos modificativos a 20/12/2026; solo correcciones de errores. La reforma 2025/0130(COD) está firmada (16/12/2026) y pendiente de publicar en el Diario Oficial. Cambia los arts. 4, 30.5, 40.1 y 42.1, no los que se citan aquí; el del art. 30.5 afecta al registro de actividades (P-013). Su art. 6.1 admite, entre otras bases:
 - «c) el tratamiento es necesario para el cumplimiento de una obligación legal aplicable al responsable del tratamiento»;
 - «f) el tratamiento es necesario para la satisfacción de intereses legítimos perseguidos por el responsable del tratamiento […]».
 
@@ -184,8 +192,8 @@ La LO 1/2002, art. 15:
 
 **Interpretación.** Ni una norma ni la autoridad de control fijan la base para una asociación.
 - **Para el acta:** la obligación legal de llevar el libro de actas (LO 1/2002, art. 14.1, que tiene rango de ley).
-- **Para el sentido del voto de cada cargo:** el interés legítimo. Se apoya en el art. 15.5: cuando la responsabilidad es solidaria, dejar constancia de un voto en contra protege a quien lo emite.
-- **Categorías especiales (art. 9 del RGPD).** No se aplican en general: los fines de la asociación (art. 3 de los Estatutos) no son políticos, filosóficos, religiosos ni sindicales, y los votos de la Junta tratan asuntos de gestión.
+- **Para el sentido del voto de cada cargo:** el interés legítimo. Se apoya en el art. 15: los miembros responden «por los acuerdos que hubiesen votado» (apartado 4) y, cuando la responsabilidad es solidaria, dejar constancia de un voto en contra protege a quien lo emite (apartado 5).
+- **Categorías especiales (art. 9 del RGPD).** No se aplican en general: los fines de la asociación (art. 3 de los Estatutos) no son políticos, filosóficos, religiosos ni sindicales, y los votos de la Junta tratan asuntos de gestión. Si un asunto concreto puede revelar opiniones o convicciones de quien vota, se revisa antes de registrar su voto.
 - **Lo que hace falta:**
   - informar a los miembros;
   - documentar la ponderación del interés legítimo;

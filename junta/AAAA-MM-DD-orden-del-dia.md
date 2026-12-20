@@ -186,6 +186,16 @@ Tipo: `acuerdo` (art. 22.1)
 La Junta Directiva acuerda que la plataforma de votaciones sea un proyecto de software de la Asociación, con licencia AGPL-3.0-or-later y la Asociación como titular de los derechos, y proponer a la Asamblea General un reglamento de régimen interno que permita licencias duales (arts. 6.4 y 15.7). Hasta que la Asamblea lo apruebe y haya una política de contribuciones (P-007), solo rige la AGPL y no se aceptan contribuciones externas.
 ```
 
+#### 19. Proyecto de software lazareto (P-016)
+
+Tipo: `acuerdo` (art. 22.1)
+
+```text
+La Junta Directiva acuerda que lazareto, una pasarela de correo en cuarentena para personas y agentes de IA, sea un proyecto de software de la Asociación, con licencia AGPL-3.0-or-later (art. 6.1). Su repositorio sigue siendo privado hasta que se valide su piloto, y entonces se publica con todo su historial. Hasta que haya una política de contribuciones (P-007), no se aceptan contribuciones externas.
+```
+
+Para conocer: está en diseño y todavía no tiene código. Publicar el repositorio antes de validar el piloto prometería algo no probado. La propuesta no dice quién es titular de los derechos, por lo que se explica en P-015.
+
 ## Fuera de este procedimiento
 
 - **P-003**, las licencias: se trata antes, solo, como primer asunto real en la plataforma (punto 2 de «Antes de abrir el primer asunto»).

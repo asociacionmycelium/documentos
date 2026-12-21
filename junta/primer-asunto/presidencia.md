@@ -93,7 +93,7 @@ Una passkey es la llave con la que entras y firmas. No es una contraseña: la gu
 
 - [ ] **Entra en el asunto:** https://votaciones.asociacionmycelium.org/firmar?organo=junta_directiva&asunto=P-003 . «Lo que te toca» dice qué toca en cada momento:
 
-  ![Lo que te toca durante la deliberación](img/comun-09-deliberacion.webp)
+  ![Lo que te toca y la propuesta durante la deliberación](img/comun-09-deliberacion.webp)
 
 - [ ] **Lee la propuesta** en «La propuesta», debajo del título del asunto: la página enseña su versión, su SHA-256 y el texto. Comprueba que es el texto de la [página común](../primer-asunto-en-la-plataforma.md#la-propuesta). Las dudas, por el canal habitual de la Junta.
 - [ ] **Si prefieres tratarlo en una reunión,** también puedes oponerte tú: elige «Oponerme al procedimiento escrito» y fírmalo, hasta que se cierre la votación.

@@ -68,6 +68,8 @@ La Presidencia abre el asunto `P-003` con su passkey de miembro. **Justo despué
 
   ![Propuesta registrada](img/opera-09-propuesta-registrada.webp)
 
+  Después, en «La propuesta», debajo del título del asunto, tiene que salir el mismo texto. Es el que leen los cargos.
+
 - [ ] **Si durante la deliberación cambia el texto,** envía la versión nueva igual, **antes de que acabe la deliberación**. Se vota la última versión.
 
 ## Durante el asunto

@@ -43,7 +43,7 @@ La Junta Directiva ratifica las licencias con las que la Asociación publica sus
 | Día 7 o después | El acta: la levanta la Secretaría-Tesorería y después la visa la Presidencia | Secretaría-Tesorería y Presidencia |
 | Después | Cada cargo comprueba el asunto sin la plataforma y manda su hoja | Los tres cargos |
 
-Mientras el asunto esté abierto, no se instala ninguna versión nueva de la plataforma.
+Mientras el asunto esté abierto, solo se instala una versión nueva de la plataforma si arregla algo que el asunto necesita, y después de validarla. Al instalarla, la instancia se reinicia y hay que volver a entrar con la passkey; lo registrado no cambia.
 
 ## Las reglas que aplica
 

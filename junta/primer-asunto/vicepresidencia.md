@@ -68,7 +68,7 @@ Una passkey es la llave con la que entras y firmas. No es una contraseña: la gu
 
   ![Lo que te toca durante la deliberación](img/comun-09-deliberacion.webp)
 
-- [ ] **Lee la propuesta** y comprueba que es el texto de la [página común](../primer-asunto-en-la-plataforma.md#la-propuesta). Las dudas, por el canal habitual de la Junta.
+- [ ] **Lee la propuesta** en «La propuesta», debajo del título del asunto: la página enseña su versión, su SHA-256 y el texto. Comprueba que es el texto de la [página común](../primer-asunto-en-la-plataforma.md#la-propuesta). Las dudas, por el canal habitual de la Junta.
 - [ ] **Si prefieres tratarlo en una reunión,** elige «Oponerme al procedimiento escrito» y fírmalo, hasta que se cierre la votación. Basta una oposición para que el asunto pase a una reunión, que convoca la Presidencia:
 
   ![Oponerse al procedimiento escrito](img/comun-10-deliberacion-actos.webp)

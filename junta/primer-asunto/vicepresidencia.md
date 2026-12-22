@@ -64,11 +64,11 @@ Una passkey es la llave con la que entras y firmas. No es una contraseña: la gu
 ## Días 1 a 4: la deliberación
 
 - [ ] **Espera el correo de la Presidencia** con las fechas del asunto.
-- [ ] **Entra en el asunto:** https://votaciones.asociacionmycelium.org/firmar?organo=junta_directiva&asunto=P-003 . «Lo que te toca» dice qué toca en cada momento:
+- [ ] **Entra en el asunto:** https://votaciones.asociacionmycelium.org/firmar?organo=junta_directiva&asunto=P-003 . Arriba, el recorrido dice en qué momento está el asunto y cuánto queda, y el recuadro destacado, lo que te toca ahora:
 
-  ![Lo que te toca y la propuesta durante la deliberación](img/comun-09-deliberacion.webp)
+  ![El recorrido, lo que te toca y la propuesta durante la deliberación](img/comun-09-deliberacion.webp)
 
-- [ ] **Lee la propuesta** en «La propuesta», debajo del título del asunto: la página enseña su versión, su SHA-256 y el texto. Comprueba que es el texto de la [página común](../primer-asunto-en-la-plataforma.md#la-propuesta). Las dudas, por el canal habitual de la Junta.
+- [ ] **Lee la propuesta** en «La propuesta», debajo del recuadro destacado: la página enseña su versión, su SHA-256 y el texto. Comprueba que es el texto de la [página común](../primer-asunto-en-la-plataforma.md#la-propuesta). Las dudas, por el canal habitual de la Junta.
 - [ ] **Si prefieres tratarlo en una reunión,** elige «Oponerme al procedimiento escrito» y fírmalo, hasta que se cierre la votación. Basta una oposición para que el asunto pase a una reunión, que convoca la Presidencia:
 
   ![Oponerse al procedimiento escrito](img/comun-10-deliberacion-actos.webp)
@@ -77,7 +77,7 @@ Una passkey es la llave con la que entras y firmas. No es una contraseña: la gu
 
 La instancia abre la votación sola cuando acaba la deliberación (puede tardar un minuto).
 
-- [ ] **Entra en el asunto.** Debajo del título, «Lo último» dice «se abrió la votación»:
+- [ ] **Entra en el asunto.** El recorrido marca «Votación», con lo que queda, y el recuadro dice «Te toca votar»:
 
   ![La votación, abierta](img/comun-11-votacion-abierta.webp)
 

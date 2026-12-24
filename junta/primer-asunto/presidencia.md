@@ -63,7 +63,7 @@ Una passkey es la llave con la que entras y firmas. No es una contraseña: la gu
 
 ## Día 1: abrir el asunto y avisar
 
-- [ ] **Entra** (como antes). Con la Junta constituida, la página ofrece «Abrir un asunto o firmar en él». Escribe `P-003` y pulsa «Ir al asunto»:
+- [ ] **Entra** (como antes). Con la Junta constituida, la página enseña sus asuntos abiertos y, debajo, «Abrir un asunto». Escribe `P-003` y pulsa «Ir al asunto»:
 
   ![Ir al asunto P-003](img/pres-01-ir-al-asunto.webp)
 

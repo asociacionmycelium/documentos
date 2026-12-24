@@ -36,7 +36,7 @@ Cada cargo crea su passkey y te manda un enlace que empieza por `https://votacio
 
 - [ ] **Pega los otros dos enlaces**, cada uno en el recuadro «El enlace que ha mandado el miembro…» de su fila. El seudónimo se rellena solo.
 - [ ] **En cada fila, elige el cargo** (`presidencia`, `vicepresidencia`, `secretaria_tesoreria`) y deja marcado «Vota».
-- [ ] **Quita la cuarta fila.** El formulario propone una por cada cargo de las reglas, y la vocalía no está ocupada. Pulsa su «Quitar»:
+- [ ] **Quita la cuarta fila.** El formulario propone una por cada cargo de las reglas, y la vocalía no está ocupada. Pulsa su «Quitar» (si la dejas vacía, la página no la cuenta):
 
   ![Quitar la fila que sobra](img/opera-04-quitar-fila.webp)
 
@@ -75,7 +75,7 @@ La Presidencia abre el asunto `P-003` con su passkey de miembro. **Justo despué
 ## Durante el asunto
 
 - [ ] **No instales ninguna versión nueva de la plataforma** hasta que el acta esté visada.
-- [ ] **Al final, manda a los cargos la página de verificación** (`verificar.html`) con su SHA-256, para el paso «Comprobar el asunto» de su guía.
+- [ ] **Al final, manda a los cargos la página de verificación** (`verificar.html`) con su SHA-256. Descárgala de la [última versión publicada](https://github.com/asociacionmycelium/votaciones/releases/latest), no uses una anterior. Es para el paso «Comprobar el asunto» de su guía.
 
 ## Si algo no cuadra
 

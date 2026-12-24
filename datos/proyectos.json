@@ -2,7 +2,7 @@
   "esquema": "transparencia/v1/proyectos",
   "proyectos": [
     {
-      "descripcion": "El sistema con el que la asociación lleva su día a día: proyectos, calendario, contactos, encuestas y eventos. Es Odoo Community, software libre, con módulos de la comunidad OCA.\n\nLa contabilidad está preparada, pero no se pondrá en marcha hasta que haya cuenta bancaria. De aquí saldrán las cuentas y las fichas de proyecto que se publican en esta página.",
+      "descripcion": "El sistema con el que la asociación lleva su día a día: proyectos, calendario, contactos, encuestas y eventos. Es Odoo Community, software libre, con módulos de la comunidad OCA.\n\nLa contabilidad está preparada, pero no se pondrá en marcha hasta que haya cuenta bancaria. De aquí salen las fichas de proyecto que se publican en esta página, y de aquí saldrán también las cuentas.",
       "estado": "en-marcha",
       "hitos": [],
       "id": "odoo",
@@ -12,7 +12,7 @@
       ]
     },
     {
-      "descripcion": "La página de la asociación y, poco a poco, el sitio donde se podrá ver en qué se gasta el dinero, qué decide la Junta y cómo avanza cada proyecto.\n\nHoy enseña el manifiesto, el estado de la asociación y los asuntos abiertos de la Junta. Las cuentas llegarán cuando haya cuenta bancaria: se publicarán asiento a asiento, en un registro que cualquiera puede comprobar sin tener que fiarse de nosotros.",
+      "descripcion": "La página de la asociación y, poco a poco, el sitio donde se podrá ver en qué se gasta el dinero, qué decide la Junta y cómo avanza cada proyecto.\n\nHoy enseña el manifiesto, el estado de la asociación, los asuntos abiertos de la Junta y los proyectos. Las cuentas llegarán cuando haya cuenta bancaria: se publicarán asiento a asiento, en un registro que cualquiera puede comprobar sin tener que fiarse de nosotros.",
       "estado": "en-marcha",
       "hitos": [
         {
@@ -23,8 +23,8 @@
           "referencia": "asociacionmycelium/transparencia#7"
         },
         {
-          "alcanzado": false,
-          "marcado": null,
+          "alcanzado": true,
+          "marcado": "2026-12-20",
           "nombre": "Proyectos en la página",
           "prevista": null,
           "referencia": "asociacionmycelium/transparencia#87"
@@ -51,7 +51,7 @@
       ]
     },
     {
-      "descripcion": "Una plataforma libre para que un órgano como nuestra Junta delibere, vote y llegue a acuerdos válidos según sus propias reglas, y para que nadie pueda cambiarlos después sin que se note.\n\nEstá en pruebas. Ya se puede decidir por escrito de principio a fin, firmar el acta y comprobarlo todo sin depender de la plataforma. Antes de decidir si la usa, la Junta la probará con un acuerdo de prueba.",
+      "descripcion": "Una plataforma libre para que un órgano como nuestra Junta delibere, vote y llegue a acuerdos válidos según sus propias reglas, y para que nadie pueda cambiarlos después sin que se note.\n\nEstá en pruebas. Ya se puede decidir por escrito de principio a fin, firmar el acta y comprobarlo todo sin depender de la plataforma. Antes de decidir si la adopta, la Junta la probará con un primer asunto real: las licencias de sus textos y su software.",
       "estado": "en-marcha",
       "hitos": [
         {

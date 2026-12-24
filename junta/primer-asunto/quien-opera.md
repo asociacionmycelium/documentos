@@ -75,7 +75,7 @@ La Presidencia abre el asunto `P-003` con su passkey de miembro. **Justo despué
 ## Durante el asunto
 
 - [ ] **No instales ninguna versión nueva de la plataforma** hasta que el acta esté visada.
-- [ ] **Al final, manda a los cargos la página de verificación** (`verificar.html`) con su SHA-256, para el paso «Comprobar el asunto» de su guía.
+- [ ] **Al final, manda a los cargos la página de verificación** (`verificar.html`) con su SHA-256. Descárgala de la [última versión publicada](https://github.com/asociacionmycelium/votaciones/releases/latest), no uses una anterior. Es para el paso «Comprobar el asunto» de su guía.
 
 ## Si algo no cuadra
 

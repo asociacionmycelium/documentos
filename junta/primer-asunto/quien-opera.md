@@ -36,7 +36,7 @@ Cada cargo crea su passkey y te manda un enlace que empieza por `https://votacio
 
 - [ ] **Pega los otros dos enlaces**, cada uno en el recuadro «El enlace que ha mandado el miembro…» de su fila. El seudónimo se rellena solo.
 - [ ] **En cada fila, elige el cargo** (`presidencia`, `vicepresidencia`, `secretaria_tesoreria`) y deja marcado «Vota».
-- [ ] **Quita la cuarta fila.** El formulario propone una por cada cargo de las reglas, y la vocalía no está ocupada. Pulsa su «Quitar»:
+- [ ] **Quita la cuarta fila.** El formulario propone una por cada cargo de las reglas, y la vocalía no está ocupada. Pulsa su «Quitar» (si la dejas vacía, la página no la cuenta):
 
   ![Quitar la fila que sobra](img/opera-04-quitar-fila.webp)
 

@@ -43,7 +43,7 @@ La Junta Directiva ratifica las licencias con las que la Asociación publica sus
 | Día 7 o después | El acta: la levanta la Secretaría-Tesorería y después la visa la Presidencia | Secretaría-Tesorería y Presidencia |
 | Después | Cada cargo comprueba el asunto sin la plataforma y manda su hoja | Los tres cargos |
 
-Mientras el asunto esté abierto, una versión nueva de la plataforma solo se instala después de validarla. Al instalarla, la instancia se reinicia y hay que volver a entrar con la passkey; lo registrado no cambia. El 22/12/2026 se instaló una que cambia el aspecto de la página del asunto, sin cambiar lo que se firma: las capturas de los pasos que quedan ya son de ella.
+Mientras el asunto esté abierto, una versión nueva de la plataforma solo se instala después de validarla. Al instalarla, la instancia se reinicia y hay que volver a entrar con la passkey; lo registrado no cambia. El 22/12/2026 se instaló una que cambia el aspecto de la página del asunto, sin cambiar lo que se firma.
 
 ## Las reglas que aplica
 
@@ -104,4 +104,4 @@ Las hojas se revisan con quien desarrolla la plataforma. Lo que salga va a las i
 
 La Secretaría-Tesorería, que custodia los libros (art. 25), guarda los ficheros descargados y el libro de actas. La Presidencia apunta el resultado de P-003 en [`pendientes.md`](pendientes.md), con la referencia del acta (su SHA-256 en el libro de actas).
 
-Las capturas de las guías son de la versión 0.12.0 de la plataforma, en una instancia de prueba con seudónimos inventados. Si la página cambia, pueden no coincidir del todo.
+Las capturas de las guías son de la versión 0.16.0 de la plataforma, en una instancia de prueba con seudónimos inventados. Si la página cambia, pueden no coincidir del todo.

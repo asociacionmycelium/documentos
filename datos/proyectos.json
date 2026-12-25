@@ -67,6 +67,13 @@
           "nombre": "Acuerdos reales con valor de libro de actas",
           "prevista": null,
           "referencia": "asociacionmycelium/votaciones#29"
+        },
+        {
+          "alcanzado": false,
+          "marcado": null,
+          "nombre": "Votos en papel o a mano alzada, registrados y verificables",
+          "prevista": null,
+          "referencia": "asociacionmycelium/votaciones#9"
         }
       ],
       "id": "votaciones",

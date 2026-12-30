@@ -178,7 +178,7 @@ La página del Ministerio citada en el apartado 2 reproduce la misma lista.
 
 ## 7. El voto nominal y la protección de datos
 
-**Verificado.** El RGPD (Reglamento (UE) 2016/679, [CELEX 32016R0679](https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32016R0679)) no tiene actos modificativos a 20/12/2026; solo correcciones de errores. La reforma 2025/0130(COD) está firmada (16/12/2026) y pendiente de publicar en el Diario Oficial. Cambia los arts. 4, 30.5, 40.1 y 42.1, no los que se citan aquí; el del art. 30.5 afecta al registro de actividades (P-013). Su art. 6.1 admite, entre otras bases:
+**Verificado.** El RGPD (Reglamento (UE) 2016/679, [CELEX 32016R0679](https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32016R0679)) tiene correcciones de errores y un acto modificativo: el Reglamento (UE) 2026/2835 ([CELEX 32026R2835](https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32026R2835)), publicado el 29/12/2026 y en vigor desde el 18/01/2027 (cotejado el 30/12/2026). Cambia los arts. 4 (puntos 27 y 28), 30.5, 40.1 y 42.1, no los apartados que se citan aquí; el del art. 30.5 afecta al registro de actividades (P-013). Su art. 6.1 admite, entre otras bases:
 - «c) el tratamiento es necesario para el cumplimiento de una obligación legal aplicable al responsable del tratamiento»;
 - «f) el tratamiento es necesario para la satisfacción de intereses legítimos perseguidos por el responsable del tratamiento […]».
 

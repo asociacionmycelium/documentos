@@ -1,20 +1,34 @@
 # Orden del día — Junta Directiva, primer procedimiento escrito (AAAA-MM-DD)
 
-> Borrador. La Junta trata estos asuntos por escrito y sin sesión (art. 27.3), en la plataforma de [votaciones](https://github.com/asociacionmycelium/votaciones) de la Asociación, cuando esté lista. Las reglas están en [`votaciones/junta-directiva.yaml`](../votaciones/junta-directiva.yaml). La fecha del nombre es la de apertura del primer asunto.
+> Borrador. La Junta trata estos asuntos por escrito y sin sesión (art. 27.3), en la plataforma de [votaciones](https://github.com/asociacionmycelium/votaciones) de la Asociación, repartidos en lotes. Las reglas están en [`votaciones/junta-directiva.yaml`](../votaciones/junta-directiva.yaml). La fecha del nombre es la de apertura del primer asunto del lote 0.
 
 ## Cómo va
 
-- **Un asunto, un registro.** Cada asunto se abre en la plataforma por separado. Tiene al menos 48 horas de deliberación y 48 de votación, su propia oposición y su propia acta. Los asuntos de la segunda parte se pueden abrir a la vez.
+- **Un asunto, un registro.** Cada asunto se abre en la plataforma por separado. Tiene al menos 48 horas de deliberación y 48 de votación, su propia oposición y su propia acta. Los asuntos de un mismo lote se pueden abrir a la vez.
 - **Tipo.** Un asunto `dar_cuenta` informa a la Junta y no se vota. Un asunto `acuerdo` se vota: a favor, en contra o abstención (art. 21.2). Si un P-NNN pide las dos cosas, sale en dos asuntos.
 - **Oposición.** Cualquier miembro puede oponerse al procedimiento escrito hasta que se cierra la votación. Con una sola oposición, ese asunto pasa a sesión (art. 27.1). Los demás asuntos siguen.
 - **Propuesta.** El texto de cada bloque de código es la propuesta literal, en texto plano, tal como se pega en la plataforma. Se puede corregir durante la deliberación, y se vota la última versión. La explicación completa está en su asunto de [`pendientes.md`](pendientes.md).
 - **Lo que se publica** de cada asunto lo decide P-006. Hasta la inscripción, solo cargos, nunca nombres.
 
+## Los lotes
+
+Los 19 asuntos no se abren a la vez: cada lote se abre cuando la Junta ha acabado con el anterior. Los asuntos conservan su número, que no es el orden de apertura.
+
+| Lote | Asuntos | Antes de abrirlo |
+|---|---|---|
+| 0 | 1 (P-014) | Lo de «Antes de abrir el primer asunto» |
+| 1 | 2 (P-004), 7 (P-001), 8 (P-002) y 10 (P-006) | El acta de P-014, visada |
+| 2 | 6, 13, 14 y 15 (P-012) | Texto al día y revisión legal |
+| 3 | 16 (P-009), 17 (P-013), 18 (P-015) y 19 (P-016) | Texto al día y revisión legal |
+| 4 | 3 y 9 (P-005), 4 y 11 (P-010), 5 y 12 (P-011) | Texto al día y revisión legal; que cada cargo haya podido leer las decisiones D1 a D50 |
+
+Están puestos al día los textos de los lotes 0 y 1 (30/12/2026). Los de los lotes 2 a 4 se revisan antes de abrir cada uno.
+
 ## Antes de abrir el primer asunto (fuera de la plataforma)
 
 1. Cada cargo recibe y conoce las notas «Para conocer» de P-014: quién ve el tráfico y la base de datos de la instancia, las reglas de la Junta en la plataforma y la conservación provisional.
-2. **P-003, las licencias, como primer asunto real en la plataforma**, fuera de este lote: los tres cargos, por escrito y sin sesión, solos, con la guía [`primer-asunto-en-la-plataforma.md`](primer-asunto-en-la-plataforma.md). Sustituye al acuerdo ficticio y hace de prueba de uso (votaciones #1 y #20). Lo que apunten las hojas de cada cargo (paso 11 de la guía) se revisa antes de seguir; si cambia las reglas, se corrigen antes de abrir este lote.
-3. La constitución de la Junta en la plataforma, firmada por todos sus miembros, y las passkeys de cada uno, con la fe de la Secretaría-Tesorería (art. 25), se hacen con P-003 (pasos 2 a 4 de la guía). Para este lote ya están hechas: no se repiten.
+2. **P-003, las licencias, ya está hecho:** fue el primer asunto real en la plataforma, con los tres cargos, por escrito y sin sesión, y su acta está visada desde el 29/12/2026. Sustituyó al acuerdo ficticio. Falta revisar las hojas de cada cargo ([guía](primer-asunto-en-la-plataforma.md)): si cambian las reglas, se corrigen antes de abrir este lote.
+3. La constitución de la Junta en la plataforma y las passkeys de cada miembro se hicieron con P-003: no se repiten.
 
 ## Primera parte: la herramienta
 
@@ -23,10 +37,10 @@
 Tipo: `acuerdo` (arts. 22.1 y 27)
 
 ```text
-La Junta Directiva acuerda deliberar y votar sus asuntos en la plataforma de votaciones de la Asociación, con las reglas del fichero votaciones/junta-directiva.yaml del repositorio documentos vigentes al abrir cada asunto, y llevar el libro de actas (art. 44.1) en soporte electrónico, empezando por el acta del asunto P-003, con firma electrónica (art. 27.4) y una prueba de integridad sellada en el tiempo, sin datos personales en ninguna cadena pública. El acta y el voto firmado de cada cargo se conservan sin límite hasta que la Junta fije un plazo junto con el registro de actividades de tratamiento (P-013). Cualquier miembro puede pedir que un asunto se trate en sesión oponiéndose al procedimiento escrito.
+La Junta Directiva acuerda deliberar y votar sus asuntos en la plataforma de votaciones de la Asociación, con las reglas del fichero votaciones/junta-directiva.yaml del repositorio documentos vigentes al abrir cada asunto, y llevar el libro de actas (art. 44.1) en soporte electrónico, empezando por el acta del asunto P-003, con firma electrónica (art. 27.4) y un sello de tiempo. En una cadena de bloques pública no se guarda ningún dato personal legible, ni cifrado, ni su hash directo: solo un compromiso con un valor secreto que se guarda fuera de ella. El acta y el voto firmado de cada cargo se conservan mientras hagan falta para probar los acuerdos y responder de ellos; la Junta fija su plazo antes del 31/12/2027 y, después, lo revisa cada año. Cualquier miembro puede pedir que un asunto se trate en sesión oponiéndose al procedimiento escrito.
 ```
 
-Es el primer asunto de este lote; antes ya se habrá tratado P-003 (ver «Antes de abrir el primer asunto»). Los Estatutos ya permiten el voto electrónico y el acuerdo sin sesión (arts. 27.2 y 27.3): lo que se acuerda aquí es la herramienta concreta y el libro de actas. El libro empieza con el acta de P-003, que se trató antes que este acuerdo; la Secretaría-Tesorería guarda una copia descargada (art. 25), y si este asunto no se adopta, esa acta se pasa al libro que se elija. Si alguien se opone, el asunto pasa a sesión, y los de la segunda parte esperan a que se resuelva.
+Va solo, en el lote 0. Los Estatutos ya permiten el voto electrónico y el acuerdo sin sesión (arts. 27.2 y 27.3): lo que se acuerda aquí es la herramienta concreta y el libro de actas. El libro empieza con el acta de P-003, que se adoptó antes que este acuerdo; la Secretaría-Tesorería guarda una copia descargada (art. 25), y si este asunto no se adopta, esa acta se pasa al libro que se elija. Si alguien se opone, el asunto pasa a sesión, y los demás lotes esperan a que se resuelva.
 
 ## Segunda parte: los demás asuntos
 
@@ -37,7 +51,7 @@ Es el primer asunto de este lote; antes ya se habrá tratado P-003 (ver «Antes 
 Tipo: `dar_cuenta`
 
 ```text
-La Presidencia da cuenta de que el manifiesto y los Estatutos están publicados desde el 24/11/2026 en el repositorio público documentos de la Asociación, con licencia CC BY-SA 4.0. Del manifiesto se quitó la frase "Borrador para compartir entre las personas fundadoras". De los Estatutos se publica el texto íntegro aprobado en el acta fundacional, sin el cuadro de firmas, porque tiene datos personales de las personas promotoras.
+La Presidencia da cuenta de que el manifiesto y los Estatutos están publicados desde el 24/11/2026 en el repositorio público documentos de la Asociación, con licencia CC BY-SA 4.0. Del manifiesto se quitó la frase "Borrador para compartir entre las personas fundadoras". De los Estatutos se publica el texto íntegro aprobado en el acta fundacional, sin el cuadro de firmas, porque tiene datos personales de las personas promotoras. El texto publicado incluye el domicilio social (art. 7).
 ```
 
 #### 3. Registro de decisiones de la plataforma de transparencia (P-005)
@@ -79,8 +93,10 @@ La Presidencia da cuenta de la página de la Asociación, que es también la pla
 Tipo: `acuerdo` (art. 22.7)
 
 ```text
-La Junta Directiva ratifica la creación de la organización asociacionmycelium en GitHub y la aceptación de sus condiciones de servicio en nombre de la Asociación, con la configuración de seguridad descrita en el asunto P-001: autenticación en dos pasos obligatoria, commits firmados, ramas protegidas, revisión automática antes de publicar, paquetes públicos solo para la imagen de la página de transparencia y solo acciones de GitHub.
+La Junta Directiva ratifica la creación de la organización asociacionmycelium en GitHub y la aceptación de sus condiciones de servicio en nombre de la Asociación, con la configuración de seguridad descrita en el asunto P-001: autenticación en dos pasos obligatoria para sus miembros; en los repositorios públicos, commits firmados y cambios en la rama principal solo por pull request; revisión automática antes de publicar; solo acciones de GitHub; y, como paquetes públicos, solo las imágenes del software que la Asociación publica o usa, el contenido de su página y las copias de las imágenes base con las que se construyen.
 ```
+
+Para conocer: en los repositorios públicos, la Presidencia puede unir un cambio sin la aprobación de otra persona. En los privados, el plan gratuito de GitHub no permite proteger la rama principal.
 
 #### 8. Segunda persona owner de la organización en GitHub (P-002)
 
@@ -107,10 +123,10 @@ Si en la deliberación algún miembro quiere dejar fuera alguna decisión, la pr
 Tipo: `acuerdo`
 
 ```text
-La Junta Directiva acuerda publicar, en el repositorio documentos y en la página de la Asociación, de cada asunto que trate: su título, su tipo, la propuesta votada, el resultado (adoptado o no adoptado) y la fecha, en los siete días naturales siguientes al cierre. Cualquier miembro de la Junta puede pedir, antes de que venza ese plazo, que se amplíe hasta treinta días naturales. No se publica el voto de cada cargo, ni quién se apartó por conflicto de intereses, ni un recuento que deje deducir el voto, mientras no haya un análisis propio de su base jurídica. Hasta la inscripción en el Registro Nacional de Asociaciones solo aparecen cargos, nunca nombres.
+La Junta Directiva acuerda publicar, en el repositorio documentos y en la página de la Asociación, de cada asunto que trate: su título, su tipo, el texto de la propuesta, el resultado (adoptado, no adoptado o dado cuenta) y la fecha, en los siete días naturales siguientes al cierre, y el SHA-256 de su acta cuando esté visada. Cualquier miembro de la Junta puede pedir, antes de que venza ese plazo, que se amplíe hasta treinta días naturales. Si el título o la propuesta tienen datos personales, se publican sin ellos; si aun así se puede saber de quién se trata, el asunto no se publica. No se publica el acta, ni el voto de cada cargo, ni quién se opuso al procedimiento escrito, ni quién se apartó por conflicto de intereses, ni un recuento que deje deducir el voto, mientras no haya un análisis propio de su base jurídica. Hasta la inscripción en el Registro Nacional de Asociaciones solo aparecen cargos, nunca nombres.
 ```
 
-Los plazos de siete y treinta días son una propuesta: se pueden cambiar en la deliberación.
+Los plazos de siete y treinta días son una propuesta: se pueden cambiar en la deliberación. La excepción de los datos personales es para asuntos como la admisión de una persona socia o un expediente disciplinario (arts. 22.4 y 22.5).
 
 #### 11. Datos básicos de la Junta en los asistentes de IA (P-010)
 
@@ -198,7 +214,7 @@ Para conocer: está en diseño y todavía no tiene código. Publicar el reposito
 
 ## Fuera de este procedimiento
 
-- **P-003**, las licencias: se trata antes, solo, como primer asunto real en la plataforma (punto 2 de «Antes de abrir el primer asunto»).
+- **P-003**, las licencias: adoptado, con el acta visada el 29/12/2026 (ver [`pendientes.md`](pendientes.md)).
 - **P-017**, las cuentas de 2026: se tratan solas en la plataforma, después de P-003; si el 01/03/2027 no se han abierto, en sesión (arts. 27.1 y 44.2).
 - **P-007**, la política de contribuciones: hasta la primera contribución externa.
 - **P-008**, la composición de la Junta en la página: después de la inscripción.

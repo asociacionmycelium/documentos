@@ -19,15 +19,15 @@ Los 19 asuntos no se abren a la vez: cada lote se abre cuando la Junta ha acabad
 | 0 | 1 (P-014) | Lo de «Antes de abrir el primer asunto» |
 | 1 | 2 (P-004), 7 (P-001), 8 (P-002) y 10 (P-006) | El acta de P-014, visada |
 | 2 | 6, 13, 14 y 15 (P-012) | Texto al día y revisión legal |
-| 3 | 16 (P-009), 17 (P-013), 18 (P-015) y 19 (P-016) | Texto al día y revisión legal |
+| 3 | 16 (P-009), 17 (P-013), 18 (P-015) y 19 (P-016) | No antes del 18/01/2027, cuando entra en vigor la reforma que explica P-013 |
 | 4 | 3 y 9 (P-005), 4 y 11 (P-010), 5 y 12 (P-011) | Texto al día y revisión legal; que cada cargo haya podido leer las decisiones D1 a D50 |
 
-Están puestos al día los textos de los lotes 0 y 1 (30/12/2026). Los de los lotes 2 a 4 se revisan antes de abrir cada uno.
+Están puestos al día los textos de los lotes 0, 1 y 3 (30/12/2026). Los de los lotes 2 y 4 se revisan antes de abrir cada uno.
 
 ## Antes de abrir el primer asunto (fuera de la plataforma)
 
 1. Cada cargo recibe y conoce las notas «Para conocer» de P-014: quién ve el tráfico y la base de datos de la instancia, las reglas de la Junta en la plataforma y la conservación provisional.
-2. **P-003, las licencias, ya está hecho:** fue el primer asunto real en la plataforma, con los tres cargos, por escrito y sin sesión, y su acta está visada desde el 29/12/2026. Sustituyó al acuerdo ficticio. Falta revisar las hojas de cada cargo ([guía](primer-asunto-en-la-plataforma.md)): si cambian las reglas, se corrigen antes de abrir este lote.
+2. **P-003, las licencias, ya está hecho:** fue el primer asunto real en la plataforma, con los tres cargos, por escrito y sin sesión, y su acta está visada desde el 29/12/2026. Sustituyó al acuerdo ficticio.
 3. La constitución de la Junta en la plataforma y las passkeys de cada miembro se hicieron con P-003: no se repiten.
 
 ## Primera parte: la herramienta
@@ -179,38 +179,42 @@ La Junta Directiva acuerda que el pie de la página de la Asociación lleve una 
 Tipo: `acuerdo`
 
 ```text
-La Junta Directiva acuerda que en el alta se pida a cada persona socia, de forma expresa y separada de lo demás, su consentimiento para publicar su condición de socia, y que pueda retirarlo en cualquier momento. Solo se publica de quien lo haya dado, y solo el nombre con el que quiera aparecer. No se publica nada hasta la inscripción en el Registro Nacional de Asociaciones. Los datos de socios nunca se guardan en git.
+La Junta Directiva acuerda pedir a cada persona socia, en el alta o después si ya lo es, su consentimiento para publicar su condición de socia, de forma expresa, separada de lo demás y después de informarla. Darlo es voluntario: negarse o retirarlo no afecta a su condición de socia. Puede retirarlo en cualquier momento, con la misma facilidad con la que lo dio, y entonces se quita de la página sin dilación. Solo se publica de quien lo haya dado, y solo el nombre con el que quiera aparecer. No se publica nada hasta la inscripción en el Registro Nacional de Asociaciones. Los datos de socios nunca se guardan en git.
 ```
 
 Qué se publica («el nombre con el que quiera aparecer»: un alias, el nombre de pila o el nombre completo) lo decide cada persona, para exponer solo lo que quiera. Se puede cambiar en la deliberación.
+
+Para conocer: antes de pedir el consentimiento se da la información de protección de datos (art. 13 del RGPD), y la Asociación tiene que poder demostrar que lo tiene (art. 7.1); esa prueba se guarda fuera de git. Cualquiera puede copiar lo que se publica en la página: al retirar el consentimiento se quita de ella y se toman medidas razonables para avisar a quien lo enlace o lo copie (art. 17.2), pero no se puede prometer que desaparezca de todo internet. Cotejado el 30/12/2026.
 
 #### 17. Registro de actividades de tratamiento (P-013)
 
 Tipo: `acuerdo` (art. 22.1)
 
 ```text
-La Junta Directiva acuerda llevar un registro de actividades de tratamiento de datos personales: una tabla con cada tratamiento (los datos técnicos de las visitas a la página, la relación de socios, el voto de cada cargo en la plataforma de votaciones y los demás que haya). El asistente de IA puede prepararlo, y lo mantiene al día la Presidencia. Cuando esté hecho, la Junta fija en un asunto aparte el plazo de conservación del acta y del voto firmado en la plataforma de votaciones (P-014).
+La Junta Directiva acuerda llevar un registro sencillo de las actividades de tratamiento de datos personales: una tabla con cada tratamiento (los datos técnicos de las visitas a la página, la relación de socios, el voto de cada cargo en la plataforma de votaciones y los demás que haya), para qué se hace, qué tipos de datos usa, quién los recibe y cuánto se conservan. La tabla no contiene datos de ninguna persona. La mantiene al día la Presidencia, que puede prepararla con el asistente de IA, y se revisa al menos una vez al año.
 ```
 
-La Presidencia lo propone porque hoy lleva la parte técnica: la página, Odoo y la plataforma de votaciones. Para conocer: la UE tramita una reforma del apartado del RGPD que exime del registro a las organizaciones pequeñas (procedimiento 2025/0130(COD), aprobado en primera lectura por el Parlamento Europeo el 24/11/2026, pendiente del Consejo, cotejado el 10/12/2026). Hasta que se publique, rige el texto actual. Si la reforma quita la obligación a la Asociación, el registro sigue sirviendo para fijar los plazos de conservación.
+La Presidencia lo propone porque hoy lleva la parte técnica: la página, Odoo y la plataforma de votaciones. Para conocer: desde el 18/01/2027 la obligación de llevar este registro no alcanza a las organizaciones que emplean a menos de 1 000 personas, salvo en los tratamientos con probable alto riesgo (Reglamento (UE) 2026/2835, arts. 1 y 8, que cambia el art. 30.5 del RGPD; cotejado el 30/12/2026). Lo probable es que la Asociación quede exenta; es interpretación, sin criterio oficial encontrado. Se propone llevarlo aunque no sea obligatorio, porque la Asociación sigue teniendo que demostrar que cumple (art. 5.2 del RGPD) y ayuda a fijar cuánto se conserva cada dato. El plazo del acta y del voto firmado lo fija la Junta según P-014, y no depende de este asunto.
 
 #### 18. Proyecto de software de votaciones (P-015)
 
 Tipo: `acuerdo` (art. 22.1)
 
 ```text
-La Junta Directiva acuerda que la plataforma de votaciones sea un proyecto de software de la Asociación, con licencia AGPL-3.0-or-later y la Asociación como titular de los derechos, y proponer a la Asamblea General un reglamento de régimen interno que permita licencias duales (arts. 6.4 y 15.7). Hasta que la Asamblea lo apruebe y haya una política de contribuciones (P-007), solo rige la AGPL y no se aceptan contribuciones externas.
+La Junta Directiva acuerda que la plataforma de votaciones sea un proyecto de software de la Asociación, con licencia AGPL-3.0-or-later (art. 6.1), y proponer a la Asamblea General un reglamento de régimen interno que permita licencias duales (arts. 6.4 y 15.7). Hasta que la Asamblea lo apruebe, haya una política de contribuciones (P-007) y los derechos necesarios se hayan cedido por escrito a la Asociación, solo rige la AGPL y no se aceptan contribuciones externas.
 ```
+
+Para conocer: la propuesta no dice que la Asociación sea titular de los derechos. Sin una cesión por escrito, los derechos sobre lo que escriben las personas voluntarias son suyos (arts. 5.1 y 45 de la Ley de Propiedad Intelectual, cotejados el 30/12/2026). La explicación completa está en P-015.
 
 #### 19. Proyecto de software lazareto (P-016)
 
 Tipo: `acuerdo` (art. 22.1)
 
 ```text
-La Junta Directiva acuerda que lazareto, una pasarela de correo en cuarentena para personas y agentes de IA, sea un proyecto de software de la Asociación, con licencia AGPL-3.0-or-later (art. 6.1). Su repositorio sigue siendo privado hasta que se valide su piloto, y entonces se publica con todo su historial. Hasta que haya una política de contribuciones (P-007), no se aceptan contribuciones externas.
+La Junta Directiva acuerda que lazareto, una pasarela de correo en cuarentena para personas y agentes de IA, sea un proyecto de software de la Asociación. Se publicará con licencia AGPL-3.0-or-later (art. 6.1) cuando se valide su piloto y se compruebe que el repositorio no expone datos personales ni credenciales. Hasta entonces, el repositorio es privado. Hasta que haya una política de contribuciones (P-007), no se aceptan contribuciones externas.
 ```
 
-Para conocer: está en diseño y todavía no tiene código. Publicar el repositorio antes de validar el piloto prometería algo no probado. La propuesta no dice quién es titular de los derechos, por lo que se explica en P-015.
+Para conocer: está en desarrollo; tiene código, pero todavía no se usa con un buzón real. El art. 6.1 de los Estatutos dice que el software se publicará con licencia libre, y no dice cuándo: con este acuerdo, la Junta fija el momento. Publicar el repositorio antes de validar el piloto prometería algo no probado. La propuesta no dice quién es titular de los derechos, por lo que se explica en P-015.
 
 ## Fuera de este procedimiento
 
